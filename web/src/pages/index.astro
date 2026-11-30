@@ -2,6 +2,7 @@
 import Site from '../layouts/Site.astro';
 import Shot from '../components/Shot.astro';
 import editorShot from '../assets/home/editor.webp';
+import navigatorShot from '../assets/manual/navigator-inside.webp';
 import { byId, counts } from '../lib/devices';
 import featureData from '../data/features.json';
 
@@ -123,6 +124,7 @@ const doors = [
 	<section>
 		<h2>Find anything by typing</h2>
 		<p class="intro">Press Shift twice and type a few letters: a track, a device, a knob, a setting, or anything the menus can do. Your hands never leave the keyboard.</p>
+		<figure class="navigator-shot"><Shot src={navigatorShot} alt="The navigator inside the Keys track: its instrument, effect and clip, then what can be done to it, with the keys for each" /></figure>
 		<div class="facts">
 			<div>
 				<h3>Go anywhere</h3>

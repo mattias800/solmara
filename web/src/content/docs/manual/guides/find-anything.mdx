@@ -3,6 +3,12 @@ title: Find anything from the keyboard
 description: Go to any track, device, clip or setting, and do anything the menus can do, by typing a few letters.
 ---
 
+import Shot from '../../../../components/Shot.astro';
+import find from '../../../../assets/manual/navigator-find.webp';
+import inside from '../../../../assets/manual/navigator-inside.webp';
+import actions from '../../../../assets/manual/navigator-actions.webp';
+import setting from '../../../../assets/manual/navigator-setting.webp';
+
 On a Mac, <kbd>Cmd</kbd> is the Command key and <kbd>Alt</kbd> is Option. On Windows and Linux, <kbd>Cmd</kbd> is <kbd>Ctrl</kbd>.
 
 Solmara has three keys that take you anywhere without the mouse:
@@ -14,6 +20,8 @@ Solmara has three keys that take you anywhere without the mouse:
 ## Go to anything
 
 Press <kbd>Shift</kbd> twice, or <kbd>Cmd</kbd>+<kbd>F</kbd>, and start typing. The navigator lists what matches: tracks, devices, clips, markers, scenes, the views, and the knobs on your devices.
+
+<Shot src={find} alt="The navigator with jun typed: the Juniper Eight instrument and the June Chorus effect, both on the Keys track." />
 
 You don't need whole words. `bas` finds a track called Bass, and `bsyn` finds Bass Synth.
 
@@ -32,6 +40,8 @@ Press <kbd>Cmd</kbd>+<kbd>Enter</kbd> instead to open it in its own window: a de
 
 Press <kbd>Right</kbd> on a row to step inside it. Its name moves into the field, and the list shows what it holds: a track's devices and clips, then everything you can do to it. These are the same rows its right-click menu has.
 
+<Shot src={inside} alt="Inside the Keys track: its instrument, its effect and its clip, then the actions of its right-click menu, Rename and Duplicate track with their keys." />
+
 Press <kbd>Left</kbd> to step back out. What you had typed comes back, so you can try the next row.
 
 You can also type the action straight after the path: `lead/rename` renames the Lead track, and `verse/dupl` duplicates the Verse scene.
@@ -39,6 +49,8 @@ You can also type the action straight after the path: `lead/rename` renames the 
 ## Do something to what you are on
 
 Click a track, a device or a clip, then press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>. The navigator opens inside it and lists only what you can do with it. Type to narrow the list, and press <kbd>Enter</kbd> to do it.
+
+<Shot src={actions} alt="The actions on the Keys track, add typed: Add an audio effect, Add an instrument and Add a MIDI effect." />
 
 For example, to add a reverb to a track:
 
@@ -58,6 +70,8 @@ Press <kbd>Esc</kbd> to close the navigator. Whatever you were on keeps the keyb
 ## Find a setting
 
 Type what you are looking for, such as `buffer`, `theme` or `sample rate`, and the navigator lists the matching settings. You can also name the page first: `audio/block`.
+
+<Shot src={setting} alt="buffer typed in the navigator: the Block size setting, on the Audio page of Preferences." />
 
 Press <kbd>Enter</kbd> and Preferences opens at that page, with a beacon on the setting.
 
