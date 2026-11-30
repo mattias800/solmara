@@ -106,6 +106,7 @@ export default defineConfig({
 							items: [
 								{ label: 'Record', slug: 'manual/guides/recording' },
 								{ label: 'Audio clips', slug: 'manual/guides/audio-clips' },
+								{ label: 'Recreate a stem', slug: 'manual/guides/recreate' },
 							],
 						},
 						{

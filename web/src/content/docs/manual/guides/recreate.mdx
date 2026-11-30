@@ -1,0 +1,57 @@
+---
+title: Recreate a stem
+description: Turn a recording of one part into notes on a Solmara instrument that sounds like it, with an EQ that sets it in the mix.
+---
+
+import Shot from '../../../../components/Shot.astro';
+import find from '../../../../assets/manual/recreate-find.webp';
+import result from '../../../../assets/manual/recreate-result.webp';
+
+Do you have a stem, a recording of one part such as a synth line from a song you made elsewhere? **Recreate** plays that part again in Solmara. It hears the notes, finds the instrument preset that sounds most like the recording, and sets an EQ so the new track sits in the mix about where the stem did.
+
+The result is a starting point, not a copy. You get notes you can edit and a sound you can shape, in place of a recording you can't change.
+
+## Recreate a clip
+
+1. Right-click the audio clip and choose **Recreate on a New Track...**. Or select the clip, press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd>, type `recre` and press <kbd>Enter</kbd>.
+2. Choose how far to look:
+   - **Quick** (about 10 seconds) tries the 150 presets whose fingerprints are nearest the sound. It finds the right kind of sound.
+   - **Every preset** (about 40 seconds) tries them all. It is more likely to find the very sound.
+3. Wait while it works. You can keep working on your song in the meantime, and **Stop** leaves everything as it was.
+
+<Shot src={find} alt="The navigator on the Synth stem clip with recre typed: Recreate on a New Track." />
+
+## What you get
+
+A new track appears below the stem with three things on it:
+
+- **The instrument preset that sounds nearest.** The track is named after it.
+- **The notes** as a MIDI clip, lined up with the stem.
+- **A Parametric EQ** after the instrument, with a few broad moves: cuts and shelves, and a bell or two. It brings the sound close to where the stem sits in its mix, and its output level makes the track about as loud as the stem.
+
+Your stem stays where it is, so you can compare the two by soloing each.
+
+<Shot src={result} alt="The Synth stem track, and below it the recreated track with its MIDI clip; its instrument and the Parametric EQ with Recreate's curve below." />
+
+## Try another sound
+
+Recreate keeps the nearest sounds it found. Right-click the new track and open **Try another sound**: the list starts with the nearest, and a dot marks the one playing. Pick another to hear it in its place. The menu stays open, so you can try one after another. The notes stay, and the EQ changes to suit the new sound.
+
+The list lasts while Solmara stays open. After you reopen the project, recreate the stem again to choose anew.
+
+## Get the best results
+
+- **One sound at a time works best:** a lead, a bass line, a pad. A recording of several instruments at once is harder to hear.
+- **For a long stem, recreate a part of it.** Set the loop range over 8 to 30 seconds that show the sound well. The Recreate dialog then offers **Only the loop range**, which is faster and gives cleaner notes. Copy the MIDI on from there.
+- **Check the notes.** Recreate hears chords and melodies well, but a busy or distorted part can give extra notes. Fix them in the piano roll.
+- **Treat it as a first draft.** Shape the sound on the instrument and the EQ like any other track.
+
+## How it chooses
+
+Recreate hears the notes several ways: as a melody, as chords, and as chords with the extra notes that harmonics often cause taken out. It plays each candidate preset on those notes, offline, and compares it with the stem.
+
+It judges a sound mostly by what an EQ can't change: how its notes start and fade, how its tone moves, how noisy and how wide it is, and whether its notes and harmonics match. A preset that would need a lot of EQ to match counts as further away. The EQ it gives you is those few moves, rounded to plain values such as a cut at 230 Hz or a 3 dB high shelf.
+
+## For agents
+
+The same is available without the editor. On the command line, `recreate-clip` does it to a saved project. Through MCP, `recreate_clip` does the same, and `editor_recreate` and `editor_recreate_pick` work in the open editor. See [Make music with an agent](/manual/guides/agents/).
