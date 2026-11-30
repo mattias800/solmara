@@ -69,6 +69,7 @@ export default defineConfig({
 				{
 					label: 'How to',
 					items: [
+						{ label: 'Find anything from the keyboard', slug: 'manual/guides/find-anything' },
 						{
 							label: 'Arrange',
 							items: [
