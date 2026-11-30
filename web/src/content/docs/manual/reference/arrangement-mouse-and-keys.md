@@ -33,7 +33,7 @@ On a Mac, <kbd>Cmd</kbd> is the Command key and <kbd>Alt</kbd> is Option. On Win
 | <kbd>Cmd</kbd>+<kbd>A</kbd> | Selects every clip |
 | <kbd>Cmd</kbd>+<kbd>D</kbd> | Duplicates the selected clips, straight after them |
 | <kbd>Cmd</kbd>+<kbd>X</kbd>, <kbd>C</kbd>, <kbd>V</kbd> | Cuts, copies and pastes clips. A paste lands at the playhead, on the selected track |
-| <kbd>Cmd</kbd>+<kbd>E</kbd> | Splits the selected clip at the playhead |
+| <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> | Splits the selected clips at the playhead |
 | <kbd>Delete</kbd> / <kbd>Backspace</kbd> | Deletes the selected clips |
 | <kbd>Enter</kbd> | Opens the selected clip's editor in the main area |
 | <kbd>Esc</kbd> | Goes back from a clip's editor to the arrangement |

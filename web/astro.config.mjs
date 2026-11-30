@@ -69,6 +69,7 @@ export default defineConfig({
 				{
 					label: 'How to',
 					items: [
+						{ label: 'Find anything from the keyboard', slug: 'manual/guides/find-anything' },
 						{
 							label: 'Arrange',
 							items: [
@@ -105,6 +106,7 @@ export default defineConfig({
 							items: [
 								{ label: 'Record', slug: 'manual/guides/recording' },
 								{ label: 'Audio clips', slug: 'manual/guides/audio-clips' },
+								{ label: 'Recreate a stem', slug: 'manual/guides/recreate' },
 							],
 						},
 						{

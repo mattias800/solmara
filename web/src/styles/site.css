@@ -146,3 +146,6 @@ footer {
 .ways-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 40px 32px; margin-top: 40px; }
 .ways-shots .instrument .face { aspect-ratio: 2 / 1; }
 .mastering-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: start; }
+
+.navigator-shot { margin: 0 0 24px; }
+.navigator-shot img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 12px; }

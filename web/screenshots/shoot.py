@@ -1,10 +1,11 @@
 """Makes the manual's pictures from Solmara itself, so they can be made again
 whenever the editor changes.
 
-  python shoot.py BUILD_DIR [extra]
+  python shoot.py BUILD_DIR [extra|navigator|recreate]
 
 With extra, only the session, the mastering suite, the guitar rig and the
-Drum Player. The Drum Player needs a build with the AI on (DAW_BUILD_AI),
+Drum Player; with navigator, only the navigator's pictures; with recreate,
+only Recreate's. The Drum Player needs a build with the AI on (DAW_BUILD_AI),
 its model in assets/drums beside the editor or SOLMARA_DRUM_MODEL set.
 
 BUILD_DIR holds solmara and solmara-cli (solmara.exe and solmara-cli.exe on
@@ -56,7 +57,7 @@ def mark_overview(image):
 
 
 def main() -> None:
-    if len(sys.argv) not in (2, 3) or (len(sys.argv) == 3 and sys.argv[2] != "extra"):
+    if len(sys.argv) not in (2, 3) or (len(sys.argv) == 3 and sys.argv[2] not in ("extra", "navigator", "recreate")):
         sys.exit(__doc__)
     build = Path(sys.argv[1]).resolve()
     cli, app = tool(build, "solmara-cli"), tool(build, "solmara")
@@ -66,7 +67,7 @@ def main() -> None:
         song = work / "Night Drive.daw"
         run = lambda *args: subprocess.run(args, env=env, check=True, capture_output=True)
         if len(sys.argv) == 3:
-            extra_shots(cli, app, work, run)
+            {"navigator": navigator_shots, "recreate": recreate_shots, "extra": extra_shots}[sys.argv[2]](cli, app, work, run)
             return
         run(cli, "new", str(song), "Night Drive", "--empty")
         run(cli, "apply", str(song), str(HERE / "night-drive.json"))
@@ -133,6 +134,8 @@ def main() -> None:
         Image.open(window).convert("RGB").save(out / "window.webp", quality=90, method=6)
         print("Composer:", out / "window.webp")
         extra_shots(cli, app, work, run)
+        navigator_shots(cli, app, work, run)
+        recreate_shots(cli, app, work, run)
 
 
 def extra_shots(cli: str, app: str, work: Path, run) -> None:
@@ -193,6 +196,68 @@ def extra_shots(cli: str, app: str, work: Path, run) -> None:
     window = next(work.glob("drums-device_*.bmp"))
     Image.open(window).convert("RGB").save(manual / "drum-player.webp", quality=88, method=6)
     print("The extra pictures:", manual)
+
+
+def navigator_shots(cli: str, app: str, work: Path, run) -> None:
+    """The navigator over the manual's song, as Find anything from the keyboard shows it:
+    found by typing, a track stepped into, the actions on a track, and a setting."""
+    import json
+    manual = HERE.parent / "src" / "assets" / "manual"
+    manual.mkdir(parents=True, exist_ok=True)
+    song = work / "Navigator.daw"
+    run(cli, "new", str(song), "Night Drive", "--empty")
+    run(cli, "apply", str(song), str(HERE / "manual-song.json"))
+    for panel in ("library", "inspector", "editor"):
+        run(cli, "layout", str(song), panel, "on")
+
+    def shot(name: str, *flags: str) -> None:
+        bmp, anchors = work / f"{name}.bmp", work / f"{name}.json"
+        run(app, str(song), "--select", "track_3", *flags, "--screenshot", str(bmp), "--screenshot-size", "1600", "950",
+            "--screenshot-scale", str(SCALE), "--screenshot-anchors", str(anchors))
+        # The navigator's panel alone, by its anchor, with a little of the editor round it.
+        x, y, w, h = next(a["rect"] for a in json.loads(anchors.read_text(encoding="utf-8"))["anchors"] if a["name"] == "navigator")
+        pad = 10
+        box = (int((x - pad) * SCALE), int((y - pad) * SCALE), int((x + w + pad) * SCALE), int((y + h + pad) * SCALE))
+        Image.open(bmp).convert("RGB").crop(box).save(manual / f"{name}.webp", quality=90, method=6)
+
+    shot("navigator-find", "--navigator", "jun")
+    shot("navigator-inside", "--navigator", "keys/")
+    shot("navigator-actions", "--actions", "track_3", "--navigator", "add")
+    shot("navigator-setting", "--navigator", "buffer")
+    print("The navigator's pictures:", manual)
+
+
+def recreate_shots(cli: str, app: str, work: Path, run) -> None:
+    """Recreate on a synth's stem: found from the keyboard on the stem's clip, and
+    the track it makes, its instrument and its quick EQ shown."""
+    import json
+    manual = HERE.parent / "src" / "assets" / "manual"
+    manual.mkdir(parents=True, exist_ok=True)
+    song = work / "Recreate.daw"
+    run(cli, "new", str(song), "Night Drive", "--empty")
+    made = json.loads(run(cli, "apply", str(song), str(HERE / "recreate-stem.json")).stdout)
+    stem = made["results"][-1]["clip"]
+    recreated = json.loads(run(cli, "recreate-clip", str(song), stem).stdout)
+    for panel in ("library", "inspector"):
+        run(cli, "layout", str(song), panel, "off")
+
+    # Cmd+Shift+A on the stem's clip, "recre" typed: the navigator alone.
+    bmp, anchors = work / "recreate-find.bmp", work / "recreate-find.json"
+    run(app, str(song), "--actions", stem, "--navigator", "recre", "--screenshot", str(bmp), "--screenshot-size", "1600", "950",
+        "--screenshot-scale", str(SCALE), "--screenshot-anchors", str(anchors))
+    x, y, w, h = next(a["rect"] for a in json.loads(anchors.read_text(encoding="utf-8"))["anchors"] if a["name"] == "navigator")
+    pad = 10
+    box = (int((x - pad) * SCALE), int((y - pad) * SCALE), int((x + w + pad) * SCALE), int((y + h + pad) * SCALE))
+    Image.open(bmp).convert("RGB").crop(box).save(manual / "recreate-find.webp", quality=90, method=6)
+
+    # The stem and the track made below it, its devices shown; never the status line.
+    bmp = work / "recreate-result.bmp"
+    # Wide enough for the instrument and the EQ after it; low, so the arrangement is just its tracks.
+    run(app, str(song), "--select", recreated["track"], "--screenshot", str(bmp), "--screenshot-size", "2400", "640",
+        "--screenshot-scale", str(SCALE))
+    image = Image.open(bmp).convert("RGB")
+    image.crop((0, 0, image.width, image.height - 32 * SCALE)).save(manual / "recreate-result.webp", quality=88, method=6)
+    print("Recreate's pictures:", manual, "made with", recreated["preset"]["name"])
 
 
 if __name__ == "__main__":

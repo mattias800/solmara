@@ -1,0 +1,86 @@
+{
+ "schemaVersion": 1,
+ "label": "A synth stem for Recreate",
+ "operations": [
+  {
+   "op": "add-track",
+   "ref": "t",
+   "name": "Synth stem",
+   "kind": "midi"
+  },
+  {
+   "op": "delete-track",
+   "track": "track_1"
+  },
+  {
+   "op": "load-preset",
+   "preset": "a625b40c-d876-50d7-930b-c54672424b73",
+   "track": "$t"
+  },
+  {
+   "op": "add-clip",
+   "ref": "c",
+   "track": "$t",
+   "startBeat": 0,
+   "lengthBeats": 16,
+   "type": "midi",
+   "name": "Synth stem"
+  },
+  {
+   "op": "add-notes",
+   "clip": "$c",
+   "text": "grid 1/8\nnotes  e4 = g4 a4 = - b4 a4 | g4 = = e4 d4 = e4 - | e4 = g4 a4 = - c5 b4 | a4 = = = g4 = - -"
+  },
+  {
+   "op": "add-device",
+   "ref": "eq",
+   "track": "$t",
+   "type": "builtin.parametric-eq"
+  },
+  {
+   "op": "set-param",
+   "parameter": "$eq.band1On",
+   "value": 1
+  },
+  {
+   "op": "set-param",
+   "parameter": "$eq.band1Freq",
+   "value": 150
+  },
+  {
+   "op": "set-param",
+   "parameter": "$eq.band3On",
+   "value": 1
+  },
+  {
+   "op": "set-param",
+   "parameter": "$eq.band3Freq",
+   "value": 400
+  },
+  {
+   "op": "set-param",
+   "parameter": "$eq.band3Gain",
+   "value": -4
+  },
+  {
+   "op": "set-param",
+   "parameter": "$eq.band3Q",
+   "value": 1.0
+  },
+  {
+   "op": "set-param",
+   "parameter": "$eq.band7Freq",
+   "value": 6000
+  },
+  {
+   "op": "set-param",
+   "parameter": "$eq.band7Gain",
+   "value": 3
+  },
+  {
+   "op": "flatten-track",
+   "ref": "stem",
+   "track": "$t"
+  }
+ ]
+}

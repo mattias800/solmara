@@ -2,6 +2,7 @@
 import Site from '../layouts/Site.astro';
 import Shot from '../components/Shot.astro';
 import editorShot from '../assets/home/editor.webp';
+import navigatorShot from '../assets/manual/navigator-inside.webp';
 import { byId, counts } from '../lib/devices';
 import featureData from '../data/features.json';
 
@@ -118,6 +119,27 @@ const doors = [
 				</a>
 			))}
 		</div>
+	</section>
+
+	<section>
+		<h2>Find anything by typing</h2>
+		<p class="intro">Press Shift twice and type a few letters: a track, a device, a knob, a setting, or anything the menus can do. Your hands never leave the keyboard.</p>
+		<figure class="navigator-shot"><Shot src={navigatorShot} alt="The navigator inside the Keys track: its instrument, effect and clip, then what can be done to it, with the keys for each" /></figure>
+		<div class="facts">
+			<div>
+				<h3>Go anywhere</h3>
+				<p>Shift twice, then <code>lead/comp</code>: the compressor on your lead track, ready to tweak. Enter goes there; Cmd/Ctrl+Enter opens its window.</p>
+			</div>
+			<div>
+				<h3>Do anything</h3>
+				<p>On a track, Cmd/Ctrl+Shift+A, type "add eff", Enter, "reverb", Enter: a reverb at the end of its chain. What you did last comes first next time.</p>
+			</div>
+			<div>
+				<h3>Learn as you go</h3>
+				<p>Alt+Enter shows where something lives instead of doing it, and its shortcut. Cmd/Ctrl+E takes you back to where you were.</p>
+			</div>
+		</div>
+		<p><a href={at('manual/guides/find-anything/')}>How it works, in the manual →</a></p>
 	</section>
 
 	<section class="facts">
