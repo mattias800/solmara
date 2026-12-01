@@ -67,7 +67,7 @@
   "kind": "Tonewheel organ",
   "text": "Ninety-one tonewheels, drawbars, percussion and a chorus-vibrato."
  },
- "Leviathan Rig": {
+ "Monster Amp": {
   "kind": "Guitar rig",
   "text": "A heavy rig in one device: gate, overdrive, distortion, amp, EQ and cabinet, each switched by itself."
  },
@@ -75,7 +75,7 @@
   "kind": "Guitar rig",
   "text": "Tight and heavy: a drive with its own attack, three amp channels, EQ and cabinet."
  },
- "Untitled Amp": {
+ "Blast Amp": {
   "kind": "Guitar rig",
   "text": "Gate, drive and boost into an amp with two gains, then EQ and cabinet."
  },

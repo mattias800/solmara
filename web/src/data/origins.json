@@ -221,7 +221,7 @@
    "circuit": "analog",
    "modeledOn": "the late-1960s American solid-state optical leveler that followed the valve one"
   },
-  "builtin.leviathan-rig": {
+  "builtin.monster-amp": {
    "circuit": "analog",
    "modeledOn": "a modern heavy-guitar rig: a gate, two drive pedals, three valve amps, an EQ and a miked cabinet"
   },
@@ -429,7 +429,7 @@
    "circuit": "analog",
    "modeledOn": "the late-1970s Japanese semi-modular monosynth with two screaming filters and a patch panel"
   },
-  "builtin.untitled-amp": {
+  "builtin.blast-amp": {
    "circuit": "analog",
    "modeledOn": "a modern tight high-gain rig: two gates, a drive, a boost, a two-gain valve amp and a miked cabinet"
   },
