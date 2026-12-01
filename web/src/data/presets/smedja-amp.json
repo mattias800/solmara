@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Big Headroom",
+  "category": "Amp",
+  "description": "One stage into a Baxandall and KT88s on a stiff supply with most of its feedback: a loud, wide, hi-fi clean that stays clean under a fuzz or a low-tuned bass."
+ },
+ {
+  "name": "Cascade Lead",
+  "category": "Amp",
+  "description": "Four stages with the stack after the first and its graphic in a V: a singing, compressed lead with endless sustain, the lows tight and the top smooth."
+ },
+ {
+  "name": "Chime Crunch",
+  "category": "Amp",
+  "description": "Two stages into the top boost and a pair of EL84s without a master, cathode-biased: a chiming, jangly crunch whose top rings over strummed chords."
+ },
+ {
+  "name": "Doom Wall",
+  "category": "Amp",
+  "description": "Four stages, wide open in the lows, into a Baxandall with the bass up and KT88s on a sagging supply: a thick, slow, fuzzy wall for down-tuned riffs."
+ },
+ {
+  "name": "Glass Clean",
+  "category": "Amp",
+  "description": "One stage, lightly bright, into the three-knob stack and a pair of 6L6s with plenty of feedback: clean to the hardest strum, the top glassy and the lows firm. For chords, arpeggios and a pedalboard in front."
+ },
+ {
+  "name": "Plexi Grind",
+  "category": "Amp",
+  "description": "Three stages into the three-knob stack and EL34s with little feedback: the open, biting rock crunch of a big head cranked, mids forward."
+ },
+ {
+  "name": "Single-Ended Spit",
+  "category": "Amp",
+  "description": "Two stages into a single EL84 on a valve rectifier that sags hard, the stack left out: a raw, spitting, lopsided small-amp grind full of even harmonics."
+ },
+ {
+  "name": "Small Box Breakup",
+  "category": "Amp",
+  "description": "Two stages into a single 6V6 on a valve rectifier that sags: clean when touched, hairy and compressed when dug into, the volume knob on the guitar the gain. A small combo turned all the way up."
+ },
+ {
+  "name": "Smooth Singer",
+  "category": "Amp",
+  "description": "Three stages, the first bright, into the stack with the middle up and a pair of 6L6s with a lot of feedback: a creamy, touch-sensitive lead that cleans up as you lighten your hand."
+ },
+ {
+  "name": "Tight Modern",
+  "category": "Amp",
+  "description": "Five stages, the first coupled thin so the lows stay out of the clipping, into the cascade's stack with its middle scooped and the depth up: a tight, saturated modern rhythm for palm mutes."
+ }
+]

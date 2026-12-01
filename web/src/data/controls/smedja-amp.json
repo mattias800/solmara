@@ -1,0 +1,464 @@
+[
+ {
+  "key": "input",
+  "label": "Input",
+  "unit": "dB",
+  "minimum": -24.0,
+  "maximum": 24.0,
+  "default": 0.0
+ },
+ {
+  "key": "stages",
+  "label": "Stages",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 4.0,
+  "default": 2.0,
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "key": "stage1Gain",
+  "label": "Stage 1 gain",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 6.0
+ },
+ {
+  "key": "stage1Bright",
+  "label": "Stage 1 bright",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Light",
+   "Strong"
+  ]
+ },
+ {
+  "key": "stage1Bypass",
+  "label": "Stage 1 cathode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Partial",
+   "None"
+  ]
+ },
+ {
+  "key": "stage1Coupling",
+  "label": "Stage 1 coupling",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Tight",
+   "Thin"
+  ]
+ },
+ {
+  "key": "stage2Gain",
+  "label": "Stage 2 gain",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 6.0
+ },
+ {
+  "key": "stage2Bright",
+  "label": "Stage 2 bright",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Light",
+   "Strong"
+  ]
+ },
+ {
+  "key": "stage2Bypass",
+  "label": "Stage 2 cathode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Partial",
+   "None"
+  ]
+ },
+ {
+  "key": "stage2Coupling",
+  "label": "Stage 2 coupling",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Tight",
+   "Thin"
+  ]
+ },
+ {
+  "key": "stage3Gain",
+  "label": "Stage 3 gain",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 6.0
+ },
+ {
+  "key": "stage3Bright",
+  "label": "Stage 3 bright",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Light",
+   "Strong"
+  ]
+ },
+ {
+  "key": "stage3Bypass",
+  "label": "Stage 3 cathode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Partial",
+   "None"
+  ]
+ },
+ {
+  "key": "stage3Coupling",
+  "label": "Stage 3 coupling",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Tight",
+   "Thin"
+  ]
+ },
+ {
+  "key": "stage4Gain",
+  "label": "Stage 4 gain",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 6.0
+ },
+ {
+  "key": "stage4Bright",
+  "label": "Stage 4 bright",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Light",
+   "Strong"
+  ]
+ },
+ {
+  "key": "stage4Bypass",
+  "label": "Stage 4 cathode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Partial",
+   "None"
+  ]
+ },
+ {
+  "key": "stage4Coupling",
+  "label": "Stage 4 coupling",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Tight",
+   "Thin"
+  ]
+ },
+ {
+  "key": "stage5Gain",
+  "label": "Stage 5 gain",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 6.0
+ },
+ {
+  "key": "stage5Bright",
+  "label": "Stage 5 bright",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Light",
+   "Strong"
+  ]
+ },
+ {
+  "key": "stage5Bypass",
+  "label": "Stage 5 cathode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Partial",
+   "None"
+  ]
+ },
+ {
+  "key": "stage5Coupling",
+  "label": "Stage 5 coupling",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Full",
+   "Tight",
+   "Thin"
+  ]
+ },
+ {
+  "key": "stack",
+  "label": "Tone stack",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 4.0,
+  "default": 0.0,
+  "choices": [
+   "TMB",
+   "Top boost",
+   "Cascade",
+   "Baxandall",
+   "None"
+  ]
+ },
+ {
+  "key": "stackPlace",
+  "label": "Stack place",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "After stage 1",
+   "After the last"
+  ]
+ },
+ {
+  "key": "bass",
+  "label": "Bass",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 5.0
+ },
+ {
+  "key": "mid",
+  "label": "Mid",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 5.0
+ },
+ {
+  "key": "treble",
+  "label": "Treble",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 5.0
+ },
+ {
+  "key": "graphic80",
+  "label": "Graphic 80 Hz",
+  "unit": "dB",
+  "minimum": -12.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "graphic240",
+  "label": "Graphic 240 Hz",
+  "unit": "dB",
+  "minimum": -12.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "graphic750",
+  "label": "Graphic 750 Hz",
+  "unit": "dB",
+  "minimum": -12.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "graphic2200",
+  "label": "Graphic 2.2 kHz",
+  "unit": "dB",
+  "minimum": -12.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "graphic6600",
+  "label": "Graphic 6.6 kHz",
+  "unit": "dB",
+  "minimum": -12.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "masterOn",
+  "label": "Master volume",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "None",
+   "On"
+  ]
+ },
+ {
+  "key": "master",
+  "label": "Master",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 5.0
+ },
+ {
+  "key": "valve",
+  "label": "Power valves",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 4.0,
+  "default": 0.0,
+  "choices": [
+   "EL34",
+   "6L6",
+   "EL84",
+   "6V6",
+   "KT88"
+  ]
+ },
+ {
+  "key": "powerMode",
+  "label": "Power",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Push-pull",
+   "Single-ended"
+  ]
+ },
+ {
+  "key": "feedback",
+  "label": "Feedback",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 50.0
+ },
+ {
+  "key": "presence",
+  "label": "Presence",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 5.0
+ },
+ {
+  "key": "depth",
+  "label": "Depth",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 0.0
+ },
+ {
+  "key": "rectifier",
+  "label": "Rectifier",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Silicon",
+   "Valve"
+  ]
+ },
+ {
+  "key": "sag",
+  "label": "Sag",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 30.0
+ },
+ {
+  "key": "load",
+  "label": "Speaker load",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 3.0,
+  "default": 0.0,
+  "choices": [
+   "4x12",
+   "2x12",
+   "1x12",
+   "Resistive"
+  ]
+ },
+ {
+  "key": "level",
+  "label": "Level",
+  "unit": "dB",
+  "minimum": -24.0,
+  "maximum": 24.0,
+  "default": 0.0
+ }
+]
