@@ -35,6 +35,15 @@ jobs:
         run: |
           npm ci
           npm run build
+      # Solmara in the browser, at /solmara/play/: its files are on the
+      # release "web" (built in the app's repository), not in this one's
+      # history. index.html is the build's solmara.html.
+      - name: Add the browser version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download web --repo "$GITHUB_REPOSITORY" --dir web/dist/play
+          mv web/dist/play/solmara.html web/dist/play/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

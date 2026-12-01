@@ -1,0 +1,39 @@
+---
+import Site from '../layouts/Site.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const at = (path: string) => `${base}/${path}`;
+---
+
+<Site
+	title="Try it in your browser"
+	description="Solmara's editor in your browser, with Neonregn, a synthwave song made in it, ready to play."
+	eyebrow="In your browser"
+	heading="Try Solmara in your browser"
+	lede="Solmara's editor in a browser tab, with nothing to install, while the computer version is on its way."
+>
+	<section>
+		<p><a class="button primary" href={at('play/')}>Open Solmara</a></p>
+		<p>It opens on <em>Neonregn</em>, a synthwave song of rain and neon made in Solmara with its own synths, effects and mastering. Click once in the page, then press the space bar to play it. Open any track's devices, change what you like, and save: what you change is kept in your browser.</p>
+	</section>
+
+	<section class="facts">
+		<div>
+			<h3>What it needs</h3>
+			<p>A recent Chrome or Edge on a computer. The first visit downloads about 120 MB: the editor and its library of sounds.</p>
+		</div>
+		<div>
+			<h3>What it does</h3>
+			<p>Play and write with every instrument and effect, record from your microphone, play it from a MIDI keyboard (allow MIDI in Preferences), and open and save projects on your own disk.</p>
+		</div>
+		<div>
+			<h3>What it leaves out</h3>
+			<p>Plugins of your own, the AI tools and anything that starts another program are for the computer version, which is not out yet. A browser plays sound with more delay than a computer's own audio does.</p>
+		</div>
+	</section>
+
+	<section class="help">
+		<h2>Found a problem?</h2>
+		<p>Tell us on <a href="https://github.com/mattias800/solmara/issues/new/choose">GitHub</a>: which browser, what you did, and what you heard.</p>
+	</section>
+</Site>
