@@ -3,25 +3,26 @@ title: Make music with an agent
 description: Connect an AI agent to Solmara, what it can do in your project, and how it shows you around.
 ---
 
+import Shot from '../../../../components/Shot.astro';
+import preferences from '../../../../assets/manual/agents-preferences.webp';
+
 An AI agent, such as Claude or Codex, can work in Solmara beside you: build a sketch, write a part, set up a mix, or find a setting and show you where it is. It works in the project you have open, and every change it makes is a step you can see, hear and undo.
 
 ## Connect an agent
 
-Solmara comes with **solmara-mcp**, a server for the [Model Context Protocol](https://modelcontextprotocol.io) that agents speak. The agent starts it as it needs it; you only tell the agent where it is.
+Solmara comes with **solmara-mcp**, a server for the [Model Context Protocol](https://modelcontextprotocol.io) that agents speak. The agent starts the server when it needs it; you only set the agent up once.
 
-In Claude Code:
+Open **Preferences › Agents**. It lists the agents Solmara knows: Claude Code, Codex, Claude Desktop, Cursor, VS Code, Windsurf and Gemini CLI. Each shows whether it is installed and set up. Press **Configure** beside yours, then start a new session of the agent.
+
+<Shot src={preferences} alt="Preferences, Agents: the solmara-mcp server's path, Claude Code and Codex configured, Claude Desktop and Cursor with Configure, others not installed." />
+
+Configure adds Solmara to the agent's own settings, keeps the rest of them, and keeps a copy of the settings as they were. If an agent can't be set up from here, the page says why.
+
+For another agent, or to do it yourself, press **Copy** on the server's row for its path, or on an agent's row for the command or text to add. In Claude Code, for example:
 
 ```sh
-claude mcp add solmara -- /path/to/solmara-mcp
+claude mcp add --scope user solmara -- "<the server's path>"
 ```
-
-For an agent that reads a JSON configuration:
-
-```json
-{"mcpServers": {"solmara": {"command": "/path/to/solmara-mcp"}}}
-```
-
-`/path/to/` is the folder Solmara is installed in.
 
 ## What it can do
 

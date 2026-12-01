@@ -1,11 +1,11 @@
 """Makes the manual's pictures from Solmara itself, so they can be made again
 whenever the editor changes.
 
-  python shoot.py BUILD_DIR [extra|navigator|recreate]
+  python shoot.py BUILD_DIR [extra|navigator|recreate|agents]
 
 With extra, only the session, the mastering suite, the guitar rig and the
 Drum Player; with navigator, only the navigator's pictures; with recreate,
-only Recreate's. The Drum Player needs a build with the AI on (DAW_BUILD_AI),
+only Recreate's; with agents, only Preferences > Agents. The Drum Player needs a build with the AI on (DAW_BUILD_AI),
 its model in assets/drums beside the editor or SOLMARA_DRUM_MODEL set.
 
 BUILD_DIR holds solmara and solmara-cli (solmara.exe and solmara-cli.exe on
@@ -57,7 +57,7 @@ def mark_overview(image):
 
 
 def main() -> None:
-    if len(sys.argv) not in (2, 3) or (len(sys.argv) == 3 and sys.argv[2] not in ("extra", "navigator", "recreate")):
+    if len(sys.argv) not in (2, 3) or (len(sys.argv) == 3 and sys.argv[2] not in ("extra", "navigator", "recreate", "agents")):
         sys.exit(__doc__)
     build = Path(sys.argv[1]).resolve()
     cli, app = tool(build, "solmara-cli"), tool(build, "solmara")
@@ -67,7 +67,7 @@ def main() -> None:
         song = work / "Night Drive.daw"
         run = lambda *args: subprocess.run(args, env=env, check=True, capture_output=True)
         if len(sys.argv) == 3:
-            {"navigator": navigator_shots, "recreate": recreate_shots, "extra": extra_shots}[sys.argv[2]](cli, app, work, run)
+            {"navigator": navigator_shots, "recreate": recreate_shots, "agents": agents_shots, "extra": extra_shots}[sys.argv[2]](cli, app, work, run)
             return
         run(cli, "new", str(song), "Night Drive", "--empty")
         run(cli, "apply", str(song), str(HERE / "night-drive.json"))
@@ -136,6 +136,7 @@ def main() -> None:
         extra_shots(cli, app, work, run)
         navigator_shots(cli, app, work, run)
         recreate_shots(cli, app, work, run)
+        agents_shots(cli, app, work, run)
 
 
 def extra_shots(cli: str, app: str, work: Path, run) -> None:
@@ -258,6 +259,32 @@ def recreate_shots(cli: str, app: str, work: Path, run) -> None:
     image = Image.open(bmp).convert("RGB")
     image.crop((0, 0, image.width, image.height - 32 * SCALE)).save(manual / "recreate-result.webp", quality=88, method=6)
     print("Recreate's pictures:", manual, "made with", recreated["preset"]["name"])
+
+
+def agents_shots(cli: str, app: str, work: Path, run) -> None:
+    """Preferences > Agents on a made-up computer, never this one's: its server where an
+    install puts it, Claude Code and Codex configured, Claude Desktop and Cursor installed."""
+    manual = HERE.parent / "src" / "assets" / "manual"
+    manual.mkdir(parents=True, exist_ok=True)
+    home = work / "home"
+    server = home / "Applications" / "Solmara.app" / "Contents" / "MacOS" / "solmara-mcp"
+    server.parent.mkdir(parents=True, exist_ok=True)
+    server.write_text("")
+    (home / ".claude").mkdir(parents=True, exist_ok=True)
+    (home / ".claude.json").write_text('{"mcpServers": {"solmara": {"command": "%s"}}}' % server)
+    (home / ".codex").mkdir(parents=True, exist_ok=True)
+    (home / ".codex" / "config.toml").write_text('[mcp_servers.solmara]\ncommand = "%s"\n' % server)
+    (home / "Library" / "Application Support" / "Claude").mkdir(parents=True, exist_ok=True)
+    (home / ".cursor").mkdir(parents=True, exist_ok=True)
+    env = dict(os.environ, HOME=str(home), SOLMARA_MCP=str(server), PATH="/usr/bin:/bin", CODEX_HOME=str(home / ".codex"),
+               SOLMARA_SETTINGS=str(work / "settings.json"))
+    bmp = work / "agents.bmp"
+    subprocess.run([app, "--preferences", "agents", "--screenshot", str(bmp), "--screenshot-size", "1400", "1000",
+                    "--screenshot-scale", str(SCALE)], env=env, check=True, capture_output=True)
+    # The Preferences window alone: 1040 by 700 points, in the middle.
+    image = Image.open(bmp).convert("RGB")
+    image.crop((180 * SCALE, 150 * SCALE, 1220 * SCALE, 850 * SCALE)).save(manual / "agents-preferences.webp", quality=90, method=6)
+    print("The agents' picture:", manual)
 
 
 if __name__ == "__main__":
