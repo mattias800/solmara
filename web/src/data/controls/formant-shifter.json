@@ -39,14 +39,14 @@
   "maximum": 2.0,
   "default": 0.0,
   "choices": [
-   "Transpose",
-   "Quantize",
-   "Robot"
+   "Free",
+   "Snap",
+   "Monotone"
   ]
  },
  {
-  "key": "link",
-  "label": "Link",
+  "key": "follow",
+  "label": "Follow",
   "unit": "choice",
   "minimum": 0.0,
   "maximum": 1.0,

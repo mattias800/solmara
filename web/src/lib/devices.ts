@@ -40,8 +40,9 @@ export interface Shown extends Device {
 }
 
 // 'unsaid' for a device whose origin the website does not tell: the MIDI
-// players, which follow another DAW's functions closely and are neither
-// called our own nor said to be modeled on software.
+// players, which follow another DAW's functions closely, and the devices
+// made with only other software as their reference (origins.json's unsaid),
+// neither called our own nor said to be modeled on software.
 export type Origin = 'own' | 'analog' | 'digital' | 'unsaid';
 /** The three parts every family's devices are shown in, in this order. */
 export const originParts: { key: Origin; label: string; short: string }[] = [
@@ -58,6 +59,7 @@ const faces = import.meta.glob<{ default: ImageMetadata }>('../assets/devices/*.
 const handWritten = blurbs as Record<string, { kind: string | null; text: string | null }>;
 const opens = opensData as unknown as Record<string, { text: string }>;
 const emulations = origins.emulations as Record<string, { circuit: 'analog' | 'digital'; modeledOn: string }>;
+const unsaid = new Set<string>(origins.unsaid);
 
 const sentence = (text: string) => text.charAt(0).toUpperCase() + text.slice(1) + (/[.!?]$/.test(text) ? '' : '.');
 /** The first sentence of the app's longer description, for a device with no shorter words. */
@@ -77,7 +79,7 @@ function shown(device: Device): Shown {
 		blurb: words?.text ?? (summary || firstSentence(device.description)),
 		inProgress: site.inProgress.includes(device.id),
 		image: device.face ? (faces[`../assets/devices/${device.face}.webp`]?.default ?? null) : null,
-		origin: device.kind === 'midi' ? 'unsaid' : (emulations[device.id]?.circuit ?? 'own'),
+		origin: device.kind === 'midi' || unsaid.has(device.id) ? 'unsaid' : (emulations[device.id]?.circuit ?? 'own'),
 		modeledOn: emulations[device.id]?.modeledOn ?? null,
 		opens: opens[device.id]?.text ?? null,
 	};

@@ -8,8 +8,8 @@
   "default": 0.0
  },
  {
-  "key": "shape",
-  "label": "Shape",
+  "key": "front",
+  "label": "Front",
   "unit": "switch",
   "minimum": 0.0,
   "maximum": 1.0,
@@ -28,24 +28,24 @@
   "default": -50.0
  },
  {
-  "key": "chug",
-  "label": "Chug",
+  "key": "pickCut",
+  "label": "Pick cut",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
   "default": 50.0
  },
  {
-  "key": "chugFreq",
-  "label": "Chug frequency",
+  "key": "pickCutFreq",
+  "label": "Pick cut frequency",
   "unit": "Hz",
   "minimum": 20.0,
   "maximum": 2500.0,
   "default": 249.0
  },
  {
-  "key": "lowDirt",
-  "label": "Low dirt",
+  "key": "subGrit",
+  "label": "Sub grit",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
@@ -104,8 +104,8 @@
   "default": 0.0
  },
  {
-  "key": "lofi",
-  "label": "Lo-fi",
+  "key": "grit",
+  "label": "Grit",
   "unit": "switch",
   "minimum": 0.0,
   "maximum": 1.0,

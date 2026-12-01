@@ -12,8 +12,10 @@ const parts = byOrigin(Astro.props.devices);
 ---
 
 {unsaid.length > 0 && (
-	<div class="rows">
-		{unsaid.map((device) => <DeviceRow device={device} />)}
+	<div class="origin-part" data-origin="unsaid">
+		<div class="rows">
+			{unsaid.map((device) => <DeviceRow device={device} />)}
+		</div>
 	</div>
 )}
 

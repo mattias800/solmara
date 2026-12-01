@@ -1,0 +1,178 @@
+---
+title: "Lo-Fi Box"
+description: "Lo-fi box: wow and flutter, saturation, bit crushing and more in one, to make a sound old."
+---
+
+{/* Written by scripts/manual_devices.py from the app and src/data/manual; edit those, or remove this line to write it by hand. */}
+
+import Shot from '../../../../../components/Shot.astro';
+import chain from '../../../../../assets/devices/chain/lo-fi-box.webp';
+import window from '../../../../../assets/devices/lo-fi-box.webp';
+
+Makes a sound old: seven modules in a row, each with an amount, a random drift and a filter that keeps it to a band or notches out what it hears. Warble is a tape's wow and flutter, synced or free, its wave shaped from a sine to a square and skewed toward a ramp; Saturate nine kinds of saturation from a pair of valves to a four-track cassette recorder, with overload, which takes back the loudness the drive adds; Crush a lower sample rate and fewer bits, smoothed or jittering, with a folding drive; Hiss 34 noises of our own (hiss, rumble, crackle, hum); Room twelve rooms of our own; Degrade tape scuffs and flutter or a codec; Echo two lines with ping-pong, grains and its repeats sent through the other modules. Intensity scales every amount at once; the modules' order can be changed. The master section has in and out gains and widths, a varispeed down to an eighth of the speed, an EQ with soft or hard cuts and a tilt, mid or speaker-like tone, a compressor that turns the whole range about one level, and a soft clip. It holds the audio back by some 6 ms (288 frames at 48 kHz).
+
+[Lo-Fi Box on the website](/solmara/effects/#lo-fi-box)
+
+## In the device chain
+
+Lo-Fi Box on a track, as it starts.
+
+<a href={chain.src} title="The picture at its full size"><Shot src={chain} alt="Lo-Fi Box in a track's device chain, as it starts." /></a>
+
+## Its window
+
+The window opens from the key in the device's header, or with **Ctrl+Shift+W** (**Cmd+Shift+W** on a Mac) while the device has the focus.
+
+<a href={window.src} title="The picture at its full size"><Shot src={window} alt="Lo-Fi Box's window, as it starts." /></a>
+
+
+## Appendix: the factory presets
+
+Lo-Fi Box comes with 33 factory presets. Click the device's name to browse them, each with a line on what it is, and try one while the song plays. See [presets](/solmara/manual/guides/devices/#presets).
+
+- **Bass:** Fat Tape Bass, Iron Bass.
+- **Bus:** Gentle Glue, Lo-Fi Beat.
+- **Digital:** Broken Stream, Early Sampler, Game Console, Jitter Bits.
+- **Drums:** Boom Bap Crunch, Dusty Breaks, Squashed Booth.
+- **FX:** Disintegrate, Grain Echoes, Half-Speed Ghost, Haunted Ballroom.
+- **Keys:** Nostalgic Keys, Seasick Keys, Toy Piano Box.
+- **Radio:** AM Radio, Phone Call, Walkie-Talkie.
+- **Space:** Demo Room, Faded Memory, Tape Echo Chamber.
+- **Tape:** Chewed Tape, Dictaphone, Reel Warmth, Warped Tape, Worn Cassette.
+- **Vinyl:** Dusty Record, Shellac 78, Warm Pressing.
+- **Vocals:** Vintage Vocal.
+
+## Appendix: every control
+
+Each of the device's controls by the name automation and the inspector give it, with the values it can take and the one it starts at.
+
+| Control | Range | Starts at |
+| --- | --- | --- |
+| Bypass | Off, On | Off |
+| Intensity | 0% to 100% | 100% |
+| Module order | 120 choices: Warble > Saturate > Crush > Room > Degrade, Warble > Saturate > Crush > Degrade > Room, Warble > Saturate > Room > Crush > Degrade, Warble > Saturate > Room > Degrade > Crush, … | Warble > Saturate > Crush > Room > Degrade |
+| Hiss | Off, On | On |
+| Hiss amount | 0% to 100% | 0% |
+| Hiss type | 34 choices: Hiss 1, Broken 1, Static 1, Static 2, … | Hiss 1 |
+| Hiss tone | -12 dB to 12 dB | 0 dB |
+| Hiss pre/post | 0% to 100% | 100% |
+| Hiss follow | 0% to 100% | 0% |
+| Hiss duck | 0% to 100% | 0% |
+| Hiss drift | 0% to 100% | 0% |
+| Hiss cut lo | 20 Hz to 20000 Hz | 20 Hz |
+| Hiss cut hi | 20 Hz to 20000 Hz | 20000 Hz |
+| Warble | Off, On | On |
+| Warble amount | 0% to 100% | 0% |
+| Wow/flutter | 0% to 100% | 25% |
+| Wow rate | 0.1 Hz to 4 Hz | 0.5 Hz |
+| Wow synced | 20 choices: 4/1D, 4/1, 2/1D, 4/1T, … | 1/1 |
+| Wow sync | Free, Sync | Free |
+| Wow stereo | Mono, Stereo | Mono |
+| Flutter rate | 6 Hz to 20 Hz | 8 Hz |
+| Flutter synced | 11 choices: 1/8, 1/16D, 1/8T, 1/16, … | 1/32 |
+| Flutter sync | Free, Sync | Free |
+| Warble wave shape | -100% to 100% | 0% |
+| Warble wave skew | -100% to 100% | 0% |
+| Warble mix | 0% to 100% | 100% |
+| Warble drift | 0% to 100% | 0% |
+| Warble filter lo | 20 Hz to 20000 Hz | 20 Hz |
+| Warble filter hi | 20 Hz to 20000 Hz | 20000 Hz |
+| Saturate | Off, On | On |
+| Saturate amount | 0% to 100% | 0% |
+| Saturate type | 9 choices: Twin Valve, Iron Core, Grind, Thick, … | Old Preamp |
+| Saturate overload | 0% to 100% | 30% |
+| Saturate mix | 0% to 100% | 100% |
+| Saturate drift | 0% to 100% | 0% |
+| Saturate filter lo | 20 Hz to 20000 Hz | 20 Hz |
+| Saturate filter hi | 20 Hz to 20000 Hz | 20000 Hz |
+| Saturate filter mode | Band, Notch | Band |
+| Crush | Off, On | On |
+| Crush amount | 0% to 100% | 0% |
+| Rate/bits | 0% to 100% | 50% |
+| Crush smooth | 0% to 100% | 0% |
+| Bit jitter | 0% to 100% | 0% |
+| Crush drive | 0% to 100% | 0% |
+| Crush mix | 0% to 100% | 100% |
+| Crush drift | 0% to 100% | 0% |
+| Crush filter lo | 20 Hz to 20000 Hz | 20 Hz |
+| Crush filter hi | 20 Hz to 20000 Hz | 20000 Hz |
+| Crush filter mode | Band, Notch | Notch |
+| Room | Off, On | On |
+| Room amount | 0% to 100% | 0% |
+| Room type | 12 choices: Bright Hall, Booth, Small Room, Studio, … | Bright Hall |
+| Room decay | 0% to 100% | 80% |
+| Room dampen | 0% to 100% | 0% |
+| Room soften | 0% to 100% | 100% |
+| Room stretch | 0% to 100% | 50% |
+| Room pan | -100% to 100% | 0% |
+| Room width | -100% to 100% | 100% |
+| Room pre-delay | 0 ms to 300 ms | 0 ms |
+| Room duck | 0% to 100% | 0% |
+| Room drift | 0% to 100% | 0% |
+| Room filter lo | 20 Hz to 20000 Hz | 20 Hz |
+| Room filter hi | 20 Hz to 20000 Hz | 20000 Hz |
+| Degrade | Off, On | On |
+| Degrade amount | 0% to 100% | 0% |
+| Degrade mode | Tape, Codec | Tape |
+| Degrade mode balance | 0% to 100% | 25% |
+| Degrade dropouts | 0% to 100% | 0% |
+| Scuff stereo | Mono, Stereo | Stereo |
+| Tape flutter rate | 6 Hz to 30 Hz | 20 Hz |
+| Tape flutter synced | 13 choices: 1/8, 1/16D, 1/8T, 1/16, … | 1/16 |
+| Tape flutter sync | Free, Sync | Free |
+| Tape wave shape | -100% to 100% | -100% |
+| Tape wave skew | -100% to 100% | 0% |
+| Tape volume/filter | 0% to 100% | 0% |
+| Codec dropouts | Stutter, Hold | Stutter |
+| Codec stretch | 0% to 100% | 0% |
+| Codec blur | 0% to 100% | 0% |
+| Codec mix | 0% to 100% | 100% |
+| Degrade filter mode | Band, Notch | Notch |
+| Degrade drift | 0% to 100% | 0% |
+| Degrade filter lo | 20 Hz to 20000 Hz | 20 Hz |
+| Degrade filter hi | 20 Hz to 20000 Hz | 20000 Hz |
+| Echo | Off, On | On |
+| Echo amount | 0% to 100% | 0% |
+| Echo solo | Off, On | Off |
+| Echo feedback clear | Off, On | Off |
+| Echo feedback | 0% to 120% | 20% |
+| Echo time left | 2 ms to 8000 ms | 300 ms |
+| Echo time right | 2 ms to 8000 ms | 300 ms |
+| Echo synced left | 19 choices: 1/32, 1/16T, 1/32D, 1/16, … | 1/8 |
+| Echo synced right | 19 choices: 1/32, 1/16T, 1/32D, 1/16, … | 1/8 |
+| Echo sync left | Free, Sync | Sync |
+| Echo sync right | Free, Sync | Sync |
+| Echo link left/right | Off, On | On |
+| Echo scrub | -250 ms to 250 ms | 0 ms |
+| Echo width | 0% to 200% | 100% |
+| Echo ping-pong | -100% to 100% | 0% |
+| Echo duck | 0% to 100% | 0% |
+| Echo smooth | 0% to 100% | 0% |
+| Echo grains | 0% to 100% | 0% |
+| Echo grain pitch | -24 semitones to 24 semitones | 0 semitones |
+| Echo grain reverse | Off, On | Off |
+| Echo grain invert | Off, On | Off |
+| Echo drift | 0% to 100% | 0% |
+| Echo filter lo | 20 Hz to 20000 Hz | 20 Hz |
+| Echo filter hi | 20 Hz to 20000 Hz | 20000 Hz |
+| Echo through warble | 0% to 100% | 0% |
+| Echo through distort | 0% to 100% | 0% |
+| Echo through digital | 0% to 100% | 0% |
+| Echo through space | 0% to 100% | 0% |
+| Echo through loss | 0% to 100% | 0% |
+| In gain | -18 dB to 18 dB | 0 dB |
+| In width | 0% to 200% | 100% |
+| Varispeed | Off, 1/2x speed (-1 oct), 1/4x speed (-2 oct), 1/8x speed (-3 oct) | Off |
+| Varispeed resync | 1/16, 1/8, 1/4, 1/2, 1/1, 2/1 | 1/4 |
+| Varispeed mix | 0% to 100% | 100% |
+| EQ | Off, On | Off |
+| EQ cut lo | 20 Hz to 20000 Hz | 20 Hz |
+| EQ cut hi | 20 Hz to 20000 Hz | 20000 Hz |
+| EQ cut lo mode | Soft, Hard | Soft |
+| EQ cut hi mode | Soft, Hard | Soft |
+| EQ tone | -12 dB to 12 dB | 0 dB |
+| EQ tone mode | Tilt, Mid, Filter 1, Filter 2 | Tilt |
+| Compress | 0% to 100% | 0% |
+| Out width | 0% to 200% | 100% |
+| Out gain | -18 dB to 18 dB | 0 dB |
+| Soft clip | Off, On | Off |

@@ -65,14 +65,14 @@
   "description": "The cabinet Monster Amp's clean amp comes with: a gentle bump round 240 Hz and a top that stays open longer than most, for clean and edge-of-break-up guitar."
  },
  {
-  "name": "Monster Hot Cab",
-  "category": "Cabinet",
-  "description": "The cabinet Monster Amp's high-gain amp comes with: full lows round 180 Hz, an even middle, and presence round 3.5 kHz."
- },
- {
-  "name": "Monster Rust Cab",
+  "name": "Monster Crunch Cab",
   "category": "Cabinet",
   "description": "The cabinet Monster Amp's crunch amp comes with: firm lows round 190 Hz and a lean middle."
+ },
+ {
+  "name": "Monster Lead Cab",
+  "category": "Cabinet",
+  "description": "The cabinet Monster Amp's lead amp comes with: full lows round 180 Hz, an even middle, and presence round 3.5 kHz."
  },
  {
   "name": "Thick",

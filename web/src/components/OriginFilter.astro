@@ -24,6 +24,7 @@ const parts = originParts.map((part) => ({ ...part, count: devices.filter((devic
 		chip.addEventListener('click', () => {
 			for (const other of chips) other.setAttribute('aria-pressed', String(other === chip));
 			const show = chip.dataset.originShow;
+			// The devices whose origin is not told (data-origin "unsaid") show under All alone.
 			for (const part of document.querySelectorAll<HTMLElement>('.origin-part'))
 				part.hidden = show !== 'all' && part.dataset.origin !== show;
 			// A family with nothing left to show is hidden too, with its heading.

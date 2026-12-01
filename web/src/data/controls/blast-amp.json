@@ -116,8 +116,8 @@
   ]
  },
  {
-  "key": "pull",
-  "label": "Pull",
+  "key": "hot",
+  "label": "Hot",
   "unit": "switch",
   "minimum": 0.0,
   "maximum": 1.0,
@@ -128,16 +128,16 @@
   ]
  },
  {
-  "key": "gain1",
-  "label": "Gain I",
+  "key": "gain",
+  "label": "Gain",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
   "default": 62.0
  },
  {
-  "key": "gain2",
-  "label": "Gain II",
+  "key": "push",
+  "label": "Push",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
