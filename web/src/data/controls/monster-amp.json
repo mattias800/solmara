@@ -16,8 +16,8 @@
   "default": -96.0
  },
  {
-  "key": "od",
-  "label": "OD",
+  "key": "drive",
+  "label": "Drive",
   "unit": "switch",
   "minimum": 0.0,
   "maximum": 1.0,
@@ -28,32 +28,32 @@
   ]
  },
  {
-  "key": "odDrive",
-  "label": "OD drive",
+  "key": "driveDrive",
+  "label": "Drive",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
   "default": 0.0
  },
  {
-  "key": "odTone",
-  "label": "OD tone",
+  "key": "driveTone",
+  "label": "Drive tone",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
   "default": 70.0
  },
  {
-  "key": "odLevel",
-  "label": "OD level",
+  "key": "driveLevel",
+  "label": "Drive level",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
   "default": 53.0
  },
  {
-  "key": "drt",
-  "label": "DRT",
+  "key": "distortion",
+  "label": "Distortion",
   "unit": "switch",
   "minimum": 0.0,
   "maximum": 1.0,
@@ -64,24 +64,24 @@
   ]
  },
  {
-  "key": "drtDist",
-  "label": "DRT distortion",
+  "key": "distortionGain",
+  "label": "Distortion gain",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
   "default": 36.0
  },
  {
-  "key": "drtFilter",
-  "label": "DRT filter",
+  "key": "distortionTone",
+  "label": "Distortion tone",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
   "default": 93.0
  },
  {
-  "key": "drtVolume",
-  "label": "DRT volume",
+  "key": "distortionLevel",
+  "label": "Distortion level",
   "unit": "%",
   "minimum": 0.0,
   "maximum": 100.0,
@@ -108,8 +108,8 @@
   "default": 2.0,
   "choices": [
    "Clean",
-   "Rust",
-   "Hot"
+   "Crunch",
+   "Lead"
   ]
  },
  {

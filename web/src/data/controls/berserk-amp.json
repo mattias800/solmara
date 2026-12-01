@@ -69,14 +69,14 @@
   ]
  },
  {
-  "key": "temper",
-  "label": "Temper",
+  "key": "voicing",
+  "label": "Voicing",
   "unit": "choice",
   "minimum": 0.0,
   "maximum": 2.0,
   "default": 0.0,
   "choices": [
-   "Calm",
+   "Mild",
    "Fierce",
    "Rage"
   ]

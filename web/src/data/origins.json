@@ -1,5 +1,15 @@
 {
- "_": "Where each device comes from. A device listed here emulates gear, analog or digital, and modeledOn says what it is modeled on, plainly: never by its maker's or its model's name, and never as another company's software. A device not listed is a design of Solmara's own.",
+ "_": "Where each device comes from. A device listed in emulations emulates gear, analog or digital, and modeledOn says what it is modeled on, plainly: never by its maker's or its model's name, and never as another company's software. A device in unsaid was made with only other software as its reference: the website says neither where it comes from nor that it is our own. Any other device is a design of Solmara's own.",
+ "unsaid": [
+  "builtin.monster-amp",
+  "builtin.djent-amp",
+  "builtin.blast-amp",
+  "builtin.modern-metal-rig",
+  "builtin.berserk-amp",
+  "builtin.lofi-box",
+  "builtin.formant-shifter",
+  "builtin.valve-character-compressor"
+ ],
  "emulations": {
   "builtin.lead-head-amplifier": {
    "circuit": "analog",
@@ -53,17 +63,9 @@
    "circuit": "analog",
    "modeledOn": "the early-1970s American semi-modular studio synth, its modules patched on the panel and played from a duophonic keyboard"
   },
-  "builtin.temper-high-gain-amplifier": {
-   "circuit": "analog",
-   "modeledOn": "a modern three-channel high-gain valve head with a temper switch"
-  },
   "builtin.console-channel-strip": {
    "circuit": "analog",
    "modeledOn": "the channel of the 1980s British large-format consoles"
-  },
-  "builtin.valve-character-compressor": {
-   "circuit": "analog",
-   "modeledOn": "the one-knob valve character compressors made for thickening drums and bass"
   },
   "builtin.chiming-combo-amplifier": {
    "circuit": "analog",
@@ -84,10 +86,6 @@
   "builtin.op-amp-distortion": {
    "circuit": "analog",
    "modeledOn": "the late-1970s American op-amp distortion pedal"
-  },
-  "builtin.modern-metal-rig": {
-   "circuit": "analog",
-   "modeledOn": "a modern metal rig: a gate, a chug, low dirt, a tight amp and a cabinet"
   },
   "builtin.clean-combo-amplifier": {
    "circuit": "analog",
@@ -141,10 +139,6 @@
    "circuit": "analog",
    "modeledOn": "the bus compressor of the 1980s British large-format consoles"
   },
-  "builtin.djent-amp": {
-   "circuit": "analog",
-   "modeledOn": "a modern progressive-metal rig: a gate, a drive, three valve amps, a nine-band EQ and a miked cabinet"
-  },
   "builtin.spring-reverb": {
    "circuit": "analog",
    "modeledOn": "the early-1960s American outboard spring reverb tank of surf guitar"
@@ -168,10 +162,6 @@
   "builtin.flip-top-bass-combo": {
    "circuit": "analog",
    "modeledOn": "the 1960s American flip-top valve bass combo of the studios"
-  },
-  "builtin.formant-shifter": {
-   "circuit": "digital",
-   "modeledOn": "the vocal transformers of 2010s pop and hip-hop"
   },
   "builtin.dimension-chorus": {
    "circuit": "analog",
@@ -220,10 +210,6 @@
   "builtin.fast-opto-compressor": {
    "circuit": "analog",
    "modeledOn": "the late-1960s American solid-state optical leveler that followed the valve one"
-  },
-  "builtin.monster-amp": {
-   "circuit": "analog",
-   "modeledOn": "a modern heavy-guitar rig: a gate, two drive pedals, three valve amps, an EQ and a miked cabinet"
   },
   "builtin.clean-boost-pedal": {
    "circuit": "analog",
@@ -429,10 +415,6 @@
    "circuit": "analog",
    "modeledOn": "the late-1970s Japanese semi-modular monosynth with two screaming filters and a patch panel"
   },
-  "builtin.blast-amp": {
-   "circuit": "analog",
-   "modeledOn": "a modern tight high-gain rig: two gates, a drive, a boost, a two-gain valve amp and a miked cabinet"
-  },
   "builtin.vireo": {
    "circuit": "digital",
    "modeledOn": "the 2000s German virtual-analog and wavetable synth of trance and dance music"
@@ -452,10 +434,6 @@
   "builtin.zener-limiter": {
    "circuit": "analog",
    "modeledOn": "the late-1960s British console limiter built on zener diodes"
-  },
-  "builtin.lofi-color": {
-   "circuit": "digital",
-   "modeledOn": "the all-in-one lo-fi color effects of 2010s beat-making: noise, wobble, distortion, digital grit, space and tape, each faded in by its own amount"
   }
  }
 }

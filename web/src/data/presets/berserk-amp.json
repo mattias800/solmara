@@ -1,32 +1,32 @@
 [
  {
-  "name": "Clean Calm",
+  "name": "Bold Rhythm",
   "category": "Amp",
-  "description": "The clean channel at calm, the gain past its middle: clean and bright, breaking up only when played hard."
+  "description": "The lead channel at bold, the depth held back: the lows cut before the gain, for tight palm mutes on a low-tuned guitar."
  },
  {
-  "name": "Clean Rage Crunch",
+  "name": "Clean Mild",
   "category": "Amp",
-  "description": "The clean channel at rage: the gain of a crunch amp, and the top lifted before it."
+  "description": "The clean channel at mild, the gain past its middle: clean and bright, breaking up only when played hard."
  },
  {
-  "name": "Fierce Rhythm",
+  "name": "Clean Wild Crunch",
   "category": "Amp",
-  "description": "The high channel at fierce, the depth held back: the lows cut before the gain, for tight palm mutes on a low-tuned guitar."
+  "description": "The clean channel at wild: the gain of a crunch amp, and the top lifted before it."
  },
  {
-  "name": "High Calm",
+  "name": "Extreme Chug",
   "category": "Amp",
-  "description": "The high channel at calm with the gain and every tone knob at noon: thick and dark, the lows kept, saturated from a quarter of the gain."
+  "description": "The extreme channel at bold with the gain low: one more stage and the lows cut before it, for fast, muted chugs."
  },
  {
-  "name": "Insane Chug",
+  "name": "Lead Mild",
   "category": "Amp",
-  "description": "The insane channel at fierce with the gain low: one more stage and the lows cut before it, for fast, muted chugs."
+  "description": "The lead channel at mild with the gain and every tone knob at noon: thick and dark, the lows kept, saturated from a quarter of the gain."
  },
  {
-  "name": "Rage Lead",
+  "name": "Wild Lead",
   "category": "Amp",
-  "description": "The high channel at rage, the gain past its middle and the middle up: the most gain of the high channel, for long notes."
+  "description": "The lead channel at wild, the gain past its middle and the middle up: the most gain of the lead channel, for long notes."
  }
 ]

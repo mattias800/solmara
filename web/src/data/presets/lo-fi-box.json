@@ -12,7 +12,7 @@
  {
   "name": "Gentle Glue",
   "category": "Bus",
-  "description": "For a bus or a whole mix: a breath of tape, hiss and wobble, gently compressed and clipped."
+  "description": "For a bus or a whole mix: a breath of tape, hiss and warble, gently compressed and clipped."
  },
  {
   "name": "Lo-Fi Beat",
@@ -35,9 +35,9 @@
   "description": "An old game console's few bits and low rate: steps and their aliasing, harsh and bright."
  },
  {
-  "name": "Sputter Bits",
+  "name": "Jitter Bits",
   "category": "Digital",
-  "description": "Few bits rounded at random, so the steps sputter with the sound; good on drums and pads."
+  "description": "Few bits rounded at random, so the steps jitter with the sound; good on drums and pads."
  },
  {
   "name": "Boom Bap Crunch",
@@ -132,7 +132,7 @@
  {
   "name": "Reel Warmth",
   "category": "Tape",
-  "description": "A good reel-to-reel, gently driven: round, a little compressed, its wobble barely there."
+  "description": "A good reel-to-reel, gently driven: round, a little compressed, its warble barely there."
  },
  {
   "name": "Warped Tape",

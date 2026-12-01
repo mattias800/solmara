@@ -52,8 +52,8 @@
   "default": 56.0
  },
  {
-  "key": "driveAttack",
-  "label": "Attack",
+  "key": "driveTight",
+  "label": "Tight",
   "unit": "choice",
   "minimum": 0.0,
   "maximum": 5.0,

@@ -196,7 +196,7 @@ def write(device: dict, site_hidden: set[str]) -> Path | None:
     if origin:
         kind = "an analog" if origin["circuit"] == "analog" else "a digital"
         lines += [f"**An emulation of {kind} original,** modeled on {origin['modeledOn']}.", ""]
-    elif device.get("kind") != "midi":  # The players' origin is not told.
+    elif device.get("kind") != "midi" and not device.get("unsaid"):  # The players' origin is not told, nor theirs whose reference is only software.
         lines += ["**A design of Solmara's own.**", ""]
     if (GUIDES / f"{device['slug']}.md").exists():
         pass  # Its guide opens with what it is, in a player's words.
@@ -247,9 +247,11 @@ def check_site_words() -> None:
 def main() -> None:
     check_site_words()
     devices = json.loads((DATA / "devices.json").read_text(encoding="utf-8"))
-    origins = json.loads((DATA / "origins.json").read_text(encoding="utf-8"))["emulations"]
+    told = json.loads((DATA / "origins.json").read_text(encoding="utf-8"))
+    origins, unsaid = told["emulations"], set(told["unsaid"])
     for device in devices:
         device["origin"] = origins.get(device["id"])
+        device["unsaid"] = device["id"] in unsaid
     hidden = set(json.loads((DATA / "site.json").read_text(encoding="utf-8"))["hidden"])
     written = [p for p in (write(d, hidden) for d in devices) if p]
     # A generated chapter for a device that is no longer there, is named
