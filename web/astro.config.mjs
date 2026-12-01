@@ -15,12 +15,9 @@ const movedRedirects = Object.fromEntries(
 		]),
 	),
 );
-// Pages whose device was renamed: to US spelling (27 November 2026), and
-// Leviathan Rig and Untitled Amp to Monster Amp and Blast Amp (1 December).
+// Pages whose device was renamed to US spelling (27 November 2026).
 const renamedRedirects = {
 	'/manual/devices/guitar-amps/a2-modeller-amp/': '/solmara/manual/devices/guitar-amps/a2-modeler-amp/',
-	'/manual/devices/guitar-amps/leviathan-rig/': '/solmara/manual/devices/guitar-amps/monster-amp/',
-	'/manual/devices/guitar-amps/untitled-amp/': '/solmara/manual/devices/guitar-amps/blast-amp/',
 };
 const deviceGroup = (label, folder) => ({
 	label,
