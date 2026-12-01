@@ -452,6 +452,10 @@
   "builtin.zener-limiter": {
    "circuit": "analog",
    "modeledOn": "the late-1960s British console limiter built on zener diodes"
+  },
+  "builtin.lofi-color": {
+   "circuit": "digital",
+   "modeledOn": "the all-in-one lo-fi color effects of 2010s beat-making: noise, wobble, distortion, digital grit, space and tape, each faded in by its own amount"
   }
  }
 }
