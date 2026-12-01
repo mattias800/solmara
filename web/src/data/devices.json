@@ -375,6 +375,21 @@
   "face": "electric-clavichord"
  },
  {
+  "id": "builtin.klang",
+  "slug": "klang",
+  "label": "Klang",
+  "kind": "instrument",
+  "group": "Synths",
+  "part": "Physical",
+  "tag": "physical modeling",
+  "summary": "mallets on bodies built from their physics: marimba, vibraphone, xylophone, chimes, glass, kalimba, plate and bell",
+  "description": "A physical modeling instrument of our own: a mallet strikes a body that rings in its partials, each at its own frequency and decay, the higher dying sooner. The body a marimba's tuned bar, a vibraphone's or a xylophone's, a free bar, a chime's tube, a glass bowl, a tine, a plate, a tuned bell or a string; its inharmonicity, decay and damping; where the mallet strikes, and how hard its head is, velocity shortening its contact as Hertz's law has it. A damper on every key let go, the sustain switch and pedal (CC 64), a vibraphone's motor, and the partials spread across the sides. A resonator tube under each bar, the head's click and bounce, rolls on a held key or by the mod wheel; a velocity curve, the bend range, a vibrato with its delay, a tremolo, an LFO and a modulation envelope for each voice, and a matrix of four rows. 24 voices.",
+  "window": true,
+  "sidechain": false,
+  "controls": 112,
+  "face": "klang"
+ },
+ {
   "id": "builtin.titan-303",
   "slug": "titan-303",
   "label": "Titan 303",
@@ -731,7 +746,7 @@
   "description": "Plays one sample from a root note, with trim, forward looping and an ADSR amplitude envelope.",
   "window": false,
   "sidechain": false,
-  "controls": 13,
+  "controls": 26,
   "face": "simple-sampler"
  },
  {
@@ -1845,6 +1860,21 @@
   "face": "guitar-auto-eq"
  },
  {
+  "id": "builtin.lofi-color",
+  "slug": "lo-fi-color",
+  "label": "Lo-Fi Color",
+  "kind": "effect",
+  "group": "Saturation",
+  "part": null,
+  "tag": "lo-fi",
+  "summary": "lo-fi color: wow and flutter, saturation, bit crushing and more in one, to make a sound old",
+  "description": "Makes a sound old: seven modules in a row, each with an amount, a random wander (flux) and a filter that focuses it on a band or cuts what it hears. Wobble is a tape's wow and flutter, synced or free, its wave morphed from a sine to a square and warped toward a ramp; Distort nine kinds of saturation from a pair of tubes to a portable cassette recorder, with overload, which takes back the loudness the drive adds; Digital a lower sample rate and fewer bits, smoothed or sputtering, with a folding drive; Noise 34 noises of our own (hiss, rumble, crackle, hum); Space twelve rooms of our own; Loss tape wear and flutter or a lossy codec; Echo two lines with ping-pong, grains and its repeats sent through the other modules. Magnitude scales every amount at once; the modules' order can be changed. The master section has in and out gains and widths, a varispeed down to an eighth of the speed, an EQ with soft or hard cuts and a tilt, mid or speaker-like tone, a compressor that turns the whole range about one level, and a soft clip. It holds the audio back by some 6 ms (288 frames at 48 kHz).",
+  "window": true,
+  "sidechain": false,
+  "controls": 128,
+  "face": "lo-fi-color"
+ },
+ {
   "id": "builtin.temper-high-gain-amplifier",
   "slug": "berserk-amp",
   "label": "Berserk Amp",
@@ -2393,7 +2423,7 @@
   "part": "Reverbs",
   "tag": "plate reverb",
   "summary": "plate reverb in the style of the late-1950s German studio plates: dense, bright tails for vocals and snare",
-  "description": "A plate reverberator modeled as a plate: a thin sheet of steel one metre by two, under tension, with one driver, two pickups for left and right, and a damping plate whose distance sets the decay. The sheet is some twenty-seven thousand modes of bending waves, each ringing at its own frequency and dying at its own rate, so the lows ring long and the highs short, the highs of a hit arrive before its lows, and the tail is dense from the start. Decay is the damper, from half a second to five and a half at low frequencies, and can be moved while the plate rings; pre-delay, low cut, high cut, width, mix, output, and a quality switch for a lighter plate with fewer modes. Both sides of the audio drive the one driver. Modeled on the large German studio plate reverberator of the late 1950s, the usual reverb for vocals and snare drums.",
+  "description": "A plate reverberator modeled as a plate: a thin sheet of steel one meter by two, under tension, with one driver, two pickups for left and right, and a damping plate whose distance sets the decay. The sheet is some twenty-seven thousand modes of bending waves, each ringing at its own frequency and dying at its own rate, so the lows ring long and the highs short, the highs of a hit arrive before its lows, and the tail is dense from the start. Decay is the damper, from half a second to five and a half at low frequencies, and can be moved while the plate rings; pre-delay, low cut, high cut, width, mix, output, and a quality switch for a lighter plate with fewer modes. Both sides of the audio drive the one driver. Modeled on the large German studio plate reverberator of the late 1950s, the usual reverb for vocals and snare drums.",
   "window": false,
   "sidechain": false,
   "controls": 8,
@@ -2408,7 +2438,7 @@
   "part": "Reverbs",
   "tag": "echo chamber",
   "summary": "studio echo chamber in the style of the 1950s Hollywood underground chambers: a real room's dense, dark bloom",
-  "description": "A studio echo chamber modeled as a room: a bare room of shellacked concrete under the studio, a loudspeaker at one end fed from the console's echo send, and two microphones whose signals come back as the return. Each of its four rooms has its size, its walls and its speaker; the time each band rings comes from them and from the air, which takes the highs on every metre, and the first reflections are the speaker's images in the walls, heard where the microphones stand. Four pairs of microphones (valve omnis, ribbons, condenser omnis, valve cardioids), moved from the speaker to the far end; decay hangs absorbent in the room, down to about a second; pre-delay and a low cut on the send, three bands and width on the return, mix and output. Modeled on the underground chambers of a 1950s Hollywood studio.",
+  "description": "A studio echo chamber modeled as a room: a bare room of shellacked concrete under the studio, a loudspeaker at one end fed from the console's echo send, and two microphones whose signals come back as the return. Each of its four rooms has its size, its walls and its speaker; the time each band rings comes from them and from the air, which takes the highs on every meter, and the first reflections are the speaker's images in the walls, heard where the microphones stand. Four pairs of microphones (valve omnis, ribbons, condenser omnis, valve cardioids), moved from the speaker to the far end; decay hangs absorbent in the room, down to about a second; pre-delay and a low cut on the send, three bands and width on the return, mix and output. Modeled on the underground chambers of a 1950s Hollywood studio.",
   "window": false,
   "sidechain": false,
   "controls": 12,

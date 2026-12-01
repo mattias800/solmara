@@ -1,0 +1,167 @@
+[
+ {
+  "name": "Fat Tape Bass",
+  "category": "Bass",
+  "description": "Bass driven into tape below 2 kHz, the top left clean, held together by the compressor."
+ },
+ {
+  "name": "Iron Bass",
+  "category": "Bass",
+  "description": "Bass through a saturated iron transformer and a folding converter: a growl over its weight."
+ },
+ {
+  "name": "Gentle Glue",
+  "category": "Bus",
+  "description": "For a bus or a whole mix: a breath of tape, hiss and wobble, gently compressed and clipped."
+ },
+ {
+  "name": "Lo-Fi Beat",
+  "category": "Bus",
+  "description": "The lo-fi beat on a bus: wavering tape, crackle, a sampler's rate, its top worn and its low end held."
+ },
+ {
+  "name": "Broken Stream",
+  "category": "Digital",
+  "description": "Audio over a bad connection: a lossy codec starved of bits, frames repeating as packets go missing."
+ },
+ {
+  "name": "Early Sampler",
+  "category": "Digital",
+  "description": "The first affordable samplers: a low rate, its images rounded off, and a converter driven warm."
+ },
+ {
+  "name": "Game Console",
+  "category": "Digital",
+  "description": "An old game console's few bits and low rate: steps and their aliasing, harsh and bright."
+ },
+ {
+  "name": "Sputter Bits",
+  "category": "Digital",
+  "description": "Few bits rounded at random, so the steps sputter with the sound; good on drums and pads."
+ },
+ {
+  "name": "Boom Bap Crunch",
+  "category": "Drums",
+  "description": "Drums through a crunchy sampler and a hard-driven preamp, squashed together and clipped soft."
+ },
+ {
+  "name": "Dusty Breaks",
+  "category": "Drums",
+  "description": "A break sampled off a record: its crackle, a taped warmth and a little of the room it was played in."
+ },
+ {
+  "name": "Squashed Booth",
+  "category": "Drums",
+  "description": "A kit in a tight booth, the room mics squashed flat and crunched."
+ },
+ {
+  "name": "Disintegrate",
+  "category": "FX",
+  "description": "The sound falling apart into a codec's frames: blurred, stretched, now and then frozen."
+ },
+ {
+  "name": "Grain Echoes",
+  "category": "FX",
+  "description": "Echoes read back as grains, an octave up and backward, piling into a shimmer."
+ },
+ {
+  "name": "Half-Speed Ghost",
+  "category": "FX",
+  "description": "The sound again an octave down at half its speed, caught up every bar, washed into a hall."
+ },
+ {
+  "name": "Haunted Ballroom",
+  "category": "FX",
+  "description": "A gramophone heard down a corridor from an empty ballroom: its horn's band and its crackle, all of it in a long hall."
+ },
+ {
+  "name": "Nostalgic Keys",
+  "category": "Keys",
+  "description": "Keys as a lo-fi beat has them: wavering, taped, softened and set in a small room."
+ },
+ {
+  "name": "Seasick Keys",
+  "category": "Keys",
+  "description": "A deep stereo wow, both sides swinging apart, half mixed in: a seasick chorus."
+ },
+ {
+  "name": "Toy Piano Box",
+  "category": "Keys",
+  "description": "A cheap keyboard's tiny sample memory and its plastic speaker."
+ },
+ {
+  "name": "AM Radio",
+  "category": "Radio",
+  "description": "A distant AM station on a kitchen radio: mono, its small speaker's band, static and its fading."
+ },
+ {
+  "name": "Phone Call",
+  "category": "Radio",
+  "description": "A voice down a mobile line: the telephone band, mono, a codec's smear and a little grit."
+ },
+ {
+  "name": "Walkie-Talkie",
+  "category": "Radio",
+  "description": "A two-way radio's squashed, clipped voice through a band of almost nothing."
+ },
+ {
+  "name": "Demo Room",
+  "category": "Space",
+  "description": "A home demo: a small room's ambience, a four-track's tape and its hiss."
+ },
+ {
+  "name": "Faded Memory",
+  "category": "Space",
+  "description": "Something half remembered: far off in a church, its top gone, wavering."
+ },
+ {
+  "name": "Tape Echo Chamber",
+  "category": "Space",
+  "description": "Dotted eighths round a worn tape loop, each repeat darker and more wobbly, into a chamber."
+ },
+ {
+  "name": "Chewed Tape",
+  "category": "Tape",
+  "description": "A tape the machine has eaten: its level falls away and drops out, its pitch stumbles."
+ },
+ {
+  "name": "Dictaphone",
+  "category": "Tape",
+  "description": "A pocket recorder's tiny tape: mono, narrow, driven hard by its own little amplifier, fluttering fast."
+ },
+ {
+  "name": "Reel Warmth",
+  "category": "Tape",
+  "description": "A good reel-to-reel, gently driven: round, a little compressed, its wobble barely there."
+ },
+ {
+  "name": "Warped Tape",
+  "category": "Tape",
+  "description": "Tape left in the sun: a deep, slow wow that bends every chord, and a little wear."
+ },
+ {
+  "name": "Worn Cassette",
+  "category": "Tape",
+  "description": "A cassette played many times: a slow wow, its hiss, a tape's soft saturation and its top worn off."
+ },
+ {
+  "name": "Dusty Record",
+  "category": "Vinyl",
+  "description": "A record pulled from a crate: crackle under it, a wow at the turn of the platter and its top softened."
+ },
+ {
+  "name": "Shellac 78",
+  "category": "Vinyl",
+  "description": "A 78 on a wind-up gramophone: mono, the band of a horn, loud crackle and surface hiss, the platter's wow at 78 rpm."
+ },
+ {
+  "name": "Warm Pressing",
+  "category": "Vinyl",
+  "description": "A clean pressing, warmly mastered: a little tube color, a darker top and crackle that you feel more than hear."
+ },
+ {
+  "name": "Vintage Vocal",
+  "category": "Vocals",
+  "description": "A voice through an old preamp and a ribbon's soft top, its mids forward, in a studio's air."
+ }
+]

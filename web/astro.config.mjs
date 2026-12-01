@@ -1,24 +1,8 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
-import { readFileSync } from 'node:fs';
-import { deviceSections, formerFolders, manualFolder } from './src/lib/manual-sections.mjs';
+import { deviceSections } from './src/lib/manual-sections.mjs';
 
-// The device chapters in the app's sections (src/lib/manual-sections.mjs);
-// each chapter's addresses from before the sections lead to it.
-const devices = JSON.parse(readFileSync(new URL('./src/data/devices.json', import.meta.url), 'utf-8'));
-const movedRedirects = Object.fromEntries(
-	devices.flatMap((device) =>
-		formerFolders(device).map((old) => [
-			`/manual/devices/${old}/${device.slug}/`,
-			`/solmara/manual/devices/${manualFolder(device)}/${device.slug}/`,
-		]),
-	),
-);
-// Pages whose device was renamed to US spelling (27 November 2026).
-const renamedRedirects = {
-	'/manual/devices/guitar-amps/a2-modeller-amp/': '/solmara/manual/devices/guitar-amps/a2-modeler-amp/',
-};
 const deviceGroup = (label, folder) => ({
 	label,
 	collapsed: true,
@@ -32,7 +16,6 @@ export default defineConfig({
 	site: 'https://mattias800.github.io',
 	base: '/solmara',
 	trailingSlash: 'always',
-	redirects: { ...movedRedirects, ...renamedRedirects },
 	integrations: [
 		starlight({
 			title: 'Solmara manual',

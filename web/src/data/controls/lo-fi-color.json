@@ -1,0 +1,1437 @@
+[
+ {
+  "key": "bypass",
+  "label": "Bypass",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "magnitude",
+  "label": "Magnitude",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "order",
+  "label": "Module order",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 119.0,
+  "default": 0.0,
+  "choices": [
+   "Wobble > Distort > Digital > Space > Loss",
+   "Wobble > Distort > Digital > Loss > Space",
+   "Wobble > Distort > Space > Digital > Loss",
+   "Wobble > Distort > Space > Loss > Digital",
+   "Wobble > Distort > Loss > Digital > Space",
+   "Wobble > Distort > Loss > Space > Digital",
+   "Wobble > Digital > Distort > Space > Loss",
+   "Wobble > Digital > Distort > Loss > Space",
+   "Wobble > Digital > Space > Distort > Loss",
+   "Wobble > Digital > Space > Loss > Distort",
+   "Wobble > Digital > Loss > Distort > Space",
+   "Wobble > Digital > Loss > Space > Distort",
+   "Wobble > Space > Distort > Digital > Loss",
+   "Wobble > Space > Distort > Loss > Digital",
+   "Wobble > Space > Digital > Distort > Loss",
+   "Wobble > Space > Digital > Loss > Distort",
+   "Wobble > Space > Loss > Distort > Digital",
+   "Wobble > Space > Loss > Digital > Distort",
+   "Wobble > Loss > Distort > Digital > Space",
+   "Wobble > Loss > Distort > Space > Digital",
+   "Wobble > Loss > Digital > Distort > Space",
+   "Wobble > Loss > Digital > Space > Distort",
+   "Wobble > Loss > Space > Distort > Digital",
+   "Wobble > Loss > Space > Digital > Distort",
+   "Distort > Wobble > Digital > Space > Loss",
+   "Distort > Wobble > Digital > Loss > Space",
+   "Distort > Wobble > Space > Digital > Loss",
+   "Distort > Wobble > Space > Loss > Digital",
+   "Distort > Wobble > Loss > Digital > Space",
+   "Distort > Wobble > Loss > Space > Digital",
+   "Distort > Digital > Wobble > Space > Loss",
+   "Distort > Digital > Wobble > Loss > Space",
+   "Distort > Digital > Space > Wobble > Loss",
+   "Distort > Digital > Space > Loss > Wobble",
+   "Distort > Digital > Loss > Wobble > Space",
+   "Distort > Digital > Loss > Space > Wobble",
+   "Distort > Space > Wobble > Digital > Loss",
+   "Distort > Space > Wobble > Loss > Digital",
+   "Distort > Space > Digital > Wobble > Loss",
+   "Distort > Space > Digital > Loss > Wobble",
+   "Distort > Space > Loss > Wobble > Digital",
+   "Distort > Space > Loss > Digital > Wobble",
+   "Distort > Loss > Wobble > Digital > Space",
+   "Distort > Loss > Wobble > Space > Digital",
+   "Distort > Loss > Digital > Wobble > Space",
+   "Distort > Loss > Digital > Space > Wobble",
+   "Distort > Loss > Space > Wobble > Digital",
+   "Distort > Loss > Space > Digital > Wobble",
+   "Digital > Wobble > Distort > Space > Loss",
+   "Digital > Wobble > Distort > Loss > Space",
+   "Digital > Wobble > Space > Distort > Loss",
+   "Digital > Wobble > Space > Loss > Distort",
+   "Digital > Wobble > Loss > Distort > Space",
+   "Digital > Wobble > Loss > Space > Distort",
+   "Digital > Distort > Wobble > Space > Loss",
+   "Digital > Distort > Wobble > Loss > Space",
+   "Digital > Distort > Space > Wobble > Loss",
+   "Digital > Distort > Space > Loss > Wobble",
+   "Digital > Distort > Loss > Wobble > Space",
+   "Digital > Distort > Loss > Space > Wobble",
+   "Digital > Space > Wobble > Distort > Loss",
+   "Digital > Space > Wobble > Loss > Distort",
+   "Digital > Space > Distort > Wobble > Loss",
+   "Digital > Space > Distort > Loss > Wobble",
+   "Digital > Space > Loss > Wobble > Distort",
+   "Digital > Space > Loss > Distort > Wobble",
+   "Digital > Loss > Wobble > Distort > Space",
+   "Digital > Loss > Wobble > Space > Distort",
+   "Digital > Loss > Distort > Wobble > Space",
+   "Digital > Loss > Distort > Space > Wobble",
+   "Digital > Loss > Space > Wobble > Distort",
+   "Digital > Loss > Space > Distort > Wobble",
+   "Space > Wobble > Distort > Digital > Loss",
+   "Space > Wobble > Distort > Loss > Digital",
+   "Space > Wobble > Digital > Distort > Loss",
+   "Space > Wobble > Digital > Loss > Distort",
+   "Space > Wobble > Loss > Distort > Digital",
+   "Space > Wobble > Loss > Digital > Distort",
+   "Space > Distort > Wobble > Digital > Loss",
+   "Space > Distort > Wobble > Loss > Digital",
+   "Space > Distort > Digital > Wobble > Loss",
+   "Space > Distort > Digital > Loss > Wobble",
+   "Space > Distort > Loss > Wobble > Digital",
+   "Space > Distort > Loss > Digital > Wobble",
+   "Space > Digital > Wobble > Distort > Loss",
+   "Space > Digital > Wobble > Loss > Distort",
+   "Space > Digital > Distort > Wobble > Loss",
+   "Space > Digital > Distort > Loss > Wobble",
+   "Space > Digital > Loss > Wobble > Distort",
+   "Space > Digital > Loss > Distort > Wobble",
+   "Space > Loss > Wobble > Distort > Digital",
+   "Space > Loss > Wobble > Digital > Distort",
+   "Space > Loss > Distort > Wobble > Digital",
+   "Space > Loss > Distort > Digital > Wobble",
+   "Space > Loss > Digital > Wobble > Distort",
+   "Space > Loss > Digital > Distort > Wobble",
+   "Loss > Wobble > Distort > Digital > Space",
+   "Loss > Wobble > Distort > Space > Digital",
+   "Loss > Wobble > Digital > Distort > Space",
+   "Loss > Wobble > Digital > Space > Distort",
+   "Loss > Wobble > Space > Distort > Digital",
+   "Loss > Wobble > Space > Digital > Distort",
+   "Loss > Distort > Wobble > Digital > Space",
+   "Loss > Distort > Wobble > Space > Digital",
+   "Loss > Distort > Digital > Wobble > Space",
+   "Loss > Distort > Digital > Space > Wobble",
+   "Loss > Distort > Space > Wobble > Digital",
+   "Loss > Distort > Space > Digital > Wobble",
+   "Loss > Digital > Wobble > Distort > Space",
+   "Loss > Digital > Wobble > Space > Distort",
+   "Loss > Digital > Distort > Wobble > Space",
+   "Loss > Digital > Distort > Space > Wobble",
+   "Loss > Digital > Space > Wobble > Distort",
+   "Loss > Digital > Space > Distort > Wobble",
+   "Loss > Space > Wobble > Distort > Digital",
+   "Loss > Space > Wobble > Digital > Distort",
+   "Loss > Space > Distort > Wobble > Digital",
+   "Loss > Space > Distort > Digital > Wobble",
+   "Loss > Space > Digital > Wobble > Distort",
+   "Loss > Space > Digital > Distort > Wobble"
+  ]
+ },
+ {
+  "key": "noiseOn",
+  "label": "Noise",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "noiseAmount",
+  "label": "Noise amount",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "noiseType",
+  "label": "Noise type",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 33.0,
+  "default": 0.0,
+  "choices": [
+   "Hiss 1",
+   "Broken 1",
+   "Noise 1",
+   "Noise 2",
+   "Noise 3",
+   "Noise 4",
+   "Hiss 2",
+   "Rumble 1",
+   "Noise 5",
+   "Broken 2",
+   "Noise 6",
+   "Rumble 2",
+   "Rumble 3",
+   "Murmur 1",
+   "Rumble 4",
+   "Murmur 2",
+   "Hiss 3",
+   "Noise 7",
+   "Crackle 1",
+   "Crackle 2",
+   "Noise 8",
+   "Murmur 3",
+   "Hiss 4",
+   "Hiss 5",
+   "Crackle 3",
+   "Crackle 4",
+   "Crackle 5",
+   "Broken 3",
+   "Broken 4",
+   "Rumble 5",
+   "Noise 9",
+   "Noise 10",
+   "Noise 11",
+   "Noise 12"
+  ]
+ },
+ {
+  "key": "noiseTone",
+  "label": "Noise tone",
+  "unit": "dB",
+  "minimum": -12.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "noisePrePost",
+  "label": "Noise pre/post",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "noiseFollow",
+  "label": "Noise follow",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "noiseDuck",
+  "label": "Noise duck",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "noiseFlux",
+  "label": "Noise flux",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "noiseLo",
+  "label": "Noise cut lo",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20.0
+ },
+ {
+  "key": "noiseHi",
+  "label": "Noise cut hi",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20000.0
+ },
+ {
+  "key": "wobbleOn",
+  "label": "Wobble",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "wobbleAmount",
+  "label": "Wobble amount",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "wobbleWowFlutter",
+  "label": "Wow/flutter",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 25.0
+ },
+ {
+  "key": "wobbleWowRate",
+  "label": "Wow rate",
+  "unit": "Hz",
+  "minimum": 0.1,
+  "maximum": 4.0,
+  "default": 0.5
+ },
+ {
+  "key": "wobbleWowDivision",
+  "label": "Wow synced",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 19.0,
+  "default": 7.0,
+  "choices": [
+   "4/1D",
+   "4/1",
+   "2/1D",
+   "4/1T",
+   "2/1",
+   "1/1D",
+   "2/1T",
+   "1/1",
+   "1/2D",
+   "1/1T",
+   "1/2",
+   "1/4D",
+   "1/2T",
+   "1/4",
+   "1/8D",
+   "1/4T",
+   "1/8",
+   "1/16D",
+   "1/8T",
+   "1/16"
+  ]
+ },
+ {
+  "key": "wobbleWowSync",
+  "label": "Wow sync",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Free",
+   "Sync"
+  ]
+ },
+ {
+  "key": "wobbleStereo",
+  "label": "Wow stereo",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Mono",
+   "Stereo"
+  ]
+ },
+ {
+  "key": "wobbleFlutterRate",
+  "label": "Flutter rate",
+  "unit": "Hz",
+  "minimum": 6.0,
+  "maximum": 20.0,
+  "default": 8.0
+ },
+ {
+  "key": "wobbleFlutterDivision",
+  "label": "Flutter synced",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 6.0,
+  "choices": [
+   "1/8",
+   "1/16D",
+   "1/8T",
+   "1/16",
+   "1/32D",
+   "1/16T",
+   "1/32",
+   "1/64D",
+   "1/32T",
+   "1/64",
+   "1/128D"
+  ]
+ },
+ {
+  "key": "wobbleFlutterSync",
+  "label": "Flutter sync",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Free",
+   "Sync"
+  ]
+ },
+ {
+  "key": "wobbleMorph",
+  "label": "Wobble shape morph",
+  "unit": "%",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "wobbleWarp",
+  "label": "Wobble shape warp",
+  "unit": "%",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "wobbleMix",
+  "label": "Wobble mix",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "wobbleFlux",
+  "label": "Wobble flux",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "wobbleLo",
+  "label": "Wobble filter lo",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20.0
+ },
+ {
+  "key": "wobbleHi",
+  "label": "Wobble filter hi",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20000.0
+ },
+ {
+  "key": "distortOn",
+  "label": "Distort",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "distortAmount",
+  "label": "Distort amount",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "distortType",
+  "label": "Distort type",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 8.0,
+  "default": 7.0,
+  "choices": [
+   "Tube Pair",
+   "Iron Transformer",
+   "Crunch",
+   "Heavy",
+   "Zap",
+   "Air Pressure",
+   "Tape",
+   "Classic Pre",
+   "Porta"
+  ]
+ },
+ {
+  "key": "distortOverload",
+  "label": "Distort overload",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 30.0
+ },
+ {
+  "key": "distortMix",
+  "label": "Distort mix",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "distortFlux",
+  "label": "Distort flux",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "distortLo",
+  "label": "Distort filter lo",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20.0
+ },
+ {
+  "key": "distortHi",
+  "label": "Distort filter hi",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20000.0
+ },
+ {
+  "key": "distortFilterMode",
+  "label": "Distort filter mode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Focus",
+   "Cut"
+  ]
+ },
+ {
+  "key": "digitalOn",
+  "label": "Digital",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "digitalAmount",
+  "label": "Digital amount",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "digitalRateBits",
+  "label": "Rate/bits",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 50.0
+ },
+ {
+  "key": "digitalSmooth",
+  "label": "Digital smooth",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "digitalSputter",
+  "label": "Bits sputter",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "digitalDrive",
+  "label": "Digital drive",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "digitalMix",
+  "label": "Digital mix",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "digitalFlux",
+  "label": "Digital flux",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "digitalLo",
+  "label": "Digital filter lo",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20.0
+ },
+ {
+  "key": "digitalHi",
+  "label": "Digital filter hi",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20000.0
+ },
+ {
+  "key": "digitalFilterMode",
+  "label": "Digital filter mode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Focus",
+   "Cut"
+  ]
+ },
+ {
+  "key": "spaceOn",
+  "label": "Space",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "spaceAmount",
+  "label": "Space amount",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "spaceType",
+  "label": "Space type",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 11.0,
+  "default": 0.0,
+  "choices": [
+   "Bright Hall",
+   "Booth",
+   "Small Room",
+   "Studio",
+   "Hall",
+   "Chamber",
+   "Tiled Room",
+   "Garage",
+   "Church",
+   "Cellar",
+   "Mono Room",
+   "Stairwell"
+  ]
+ },
+ {
+  "key": "spaceDecay",
+  "label": "Space decay",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 80.0
+ },
+ {
+  "key": "spaceDampen",
+  "label": "Space dampen",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "spaceSoften",
+  "label": "Space soften",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "spaceStretch",
+  "label": "Space stretch",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 50.0
+ },
+ {
+  "key": "spacePan",
+  "label": "Space pan",
+  "unit": "%",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "spaceWidth",
+  "label": "Space width",
+  "unit": "%",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "spacePreDelay",
+  "label": "Space pre-delay",
+  "unit": "ms",
+  "minimum": 0.0,
+  "maximum": 300.0,
+  "default": 0.0
+ },
+ {
+  "key": "spaceDuck",
+  "label": "Space duck",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "spaceFlux",
+  "label": "Space flux",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "spaceLo",
+  "label": "Space filter lo",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20.0
+ },
+ {
+  "key": "spaceHi",
+  "label": "Space filter hi",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20000.0
+ },
+ {
+  "key": "lossOn",
+  "label": "Loss",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "lossAmount",
+  "label": "Loss amount",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "lossMode",
+  "label": "Loss mode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Magnetic",
+   "Codec"
+  ]
+ },
+ {
+  "key": "lossBalance",
+  "label": "Loss mode balance",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 25.0
+ },
+ {
+  "key": "lossDropouts",
+  "label": "Loss dropouts",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "lossWearStereo",
+  "label": "Wear stereo",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Mono",
+   "Stereo"
+  ]
+ },
+ {
+  "key": "lossFlutterRate",
+  "label": "Magnetic flutter rate",
+  "unit": "Hz",
+  "minimum": 6.0,
+  "maximum": 30.0,
+  "default": 20.0
+ },
+ {
+  "key": "lossFlutterDivision",
+  "label": "Magnetic flutter synced",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 3.0,
+  "choices": [
+   "1/8",
+   "1/16D",
+   "1/8T",
+   "1/16",
+   "1/32D",
+   "1/16T",
+   "1/32",
+   "1/64D",
+   "1/32T",
+   "1/64",
+   "1/128D",
+   "1/64T",
+   "1/128"
+  ]
+ },
+ {
+  "key": "lossFlutterSync",
+  "label": "Magnetic flutter sync",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Free",
+   "Sync"
+  ]
+ },
+ {
+  "key": "lossMorph",
+  "label": "Magnetic shape morph",
+  "unit": "%",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": -100.0
+ },
+ {
+  "key": "lossWarp",
+  "label": "Magnetic shape warp",
+  "unit": "%",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "lossVolumeFilter",
+  "label": "Magnetic volume/filter",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "lossCodecDropouts",
+  "label": "Codec dropouts",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Repeat",
+   "Freeze"
+  ]
+ },
+ {
+  "key": "lossStretch",
+  "label": "Codec stretch",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "lossBlur",
+  "label": "Codec blur",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "lossCodecMix",
+  "label": "Codec mix",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "lossFilterMode",
+  "label": "Loss filter mode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Focus",
+   "Cut"
+  ]
+ },
+ {
+  "key": "lossFlux",
+  "label": "Loss flux",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "lossLo",
+  "label": "Loss filter lo",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20.0
+ },
+ {
+  "key": "lossHi",
+  "label": "Loss filter hi",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20000.0
+ },
+ {
+  "key": "echoOn",
+  "label": "Echo",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "echoAmount",
+  "label": "Echo amount",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoSolo",
+  "label": "Echo solo",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "echoClear",
+  "label": "Echo feedback clear",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "echoFeedback",
+  "label": "Echo feedback",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 120.0,
+  "default": 20.0
+ },
+ {
+  "key": "echoTimeLeft",
+  "label": "Echo time left",
+  "unit": "ms",
+  "minimum": 2.0,
+  "maximum": 8000.0,
+  "default": 300.0
+ },
+ {
+  "key": "echoTimeRight",
+  "label": "Echo time right",
+  "unit": "ms",
+  "minimum": 2.0,
+  "maximum": 8000.0,
+  "default": 300.0
+ },
+ {
+  "key": "echoDivisionLeft",
+  "label": "Echo synced left",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 18.0,
+  "default": 6.0,
+  "choices": [
+   "1/32",
+   "1/16T",
+   "1/32D",
+   "1/16",
+   "1/8T",
+   "1/16D",
+   "1/8",
+   "1/4T",
+   "1/8D",
+   "1/4",
+   "1/2T",
+   "1/4D",
+   "1/2",
+   "1/1T",
+   "1/2D",
+   "1/1",
+   "2/1T",
+   "1/1D",
+   "2/1"
+  ]
+ },
+ {
+  "key": "echoDivisionRight",
+  "label": "Echo synced right",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 18.0,
+  "default": 6.0,
+  "choices": [
+   "1/32",
+   "1/16T",
+   "1/32D",
+   "1/16",
+   "1/8T",
+   "1/16D",
+   "1/8",
+   "1/4T",
+   "1/8D",
+   "1/4",
+   "1/2T",
+   "1/4D",
+   "1/2",
+   "1/1T",
+   "1/2D",
+   "1/1",
+   "2/1T",
+   "1/1D",
+   "2/1"
+  ]
+ },
+ {
+  "key": "echoSyncLeft",
+  "label": "Echo sync left",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Free",
+   "Sync"
+  ]
+ },
+ {
+  "key": "echoSyncRight",
+  "label": "Echo sync right",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Free",
+   "Sync"
+  ]
+ },
+ {
+  "key": "echoLink",
+  "label": "Echo link left/right",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "echoScrub",
+  "label": "Echo scrub",
+  "unit": "ms",
+  "minimum": -250.0,
+  "maximum": 250.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoWidth",
+  "label": "Echo width",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 200.0,
+  "default": 100.0
+ },
+ {
+  "key": "echoPingPong",
+  "label": "Echo ping-pong",
+  "unit": "%",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoDuck",
+  "label": "Echo duck",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoSmooth",
+  "label": "Echo smooth",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoGrains",
+  "label": "Echo grains",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoGrainPitch",
+  "label": "Echo grain pitch",
+  "unit": "semitones",
+  "minimum": -24.0,
+  "maximum": 24.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoGrainReverse",
+  "label": "Echo grain reverse",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "echoGrainInvert",
+  "label": "Echo grain invert",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "echoFlux",
+  "label": "Echo flux",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoLo",
+  "label": "Echo filter lo",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20.0
+ },
+ {
+  "key": "echoHi",
+  "label": "Echo filter hi",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20000.0
+ },
+ {
+  "key": "echoWobble",
+  "label": "Echo through wobble",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoDistort",
+  "label": "Echo through distort",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoDigital",
+  "label": "Echo through digital",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoSpace",
+  "label": "Echo through space",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "echoLoss",
+  "label": "Echo through loss",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "inGain",
+  "label": "In gain",
+  "unit": "dB",
+  "minimum": -18.0,
+  "maximum": 18.0,
+  "default": 0.0
+ },
+ {
+  "key": "inWidth",
+  "label": "In width",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 200.0,
+  "default": 100.0
+ },
+ {
+  "key": "varispeed",
+  "label": "Varispeed",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 3.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "1/2x speed (-1 oct)",
+   "1/4x speed (-2 oct)",
+   "1/8x speed (-3 oct)"
+  ]
+ },
+ {
+  "key": "varispeedResync",
+  "label": "Varispeed resync",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 5.0,
+  "default": 2.0,
+  "choices": [
+   "1/16",
+   "1/8",
+   "1/4",
+   "1/2",
+   "1/1",
+   "2/1"
+  ]
+ },
+ {
+  "key": "varispeedMix",
+  "label": "Varispeed mix",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 100.0
+ },
+ {
+  "key": "eqOn",
+  "label": "EQ",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "eqLo",
+  "label": "EQ cut lo",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20.0
+ },
+ {
+  "key": "eqHi",
+  "label": "EQ cut hi",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 20000.0
+ },
+ {
+  "key": "eqLoMode",
+  "label": "EQ cut lo mode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Soft",
+   "Hard"
+  ]
+ },
+ {
+  "key": "eqHiMode",
+  "label": "EQ cut hi mode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Soft",
+   "Hard"
+  ]
+ },
+ {
+  "key": "eqTone",
+  "label": "EQ tone",
+  "unit": "dB",
+  "minimum": -12.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "eqToneMode",
+  "label": "EQ tone mode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 3.0,
+  "default": 0.0,
+  "choices": [
+   "Tilt",
+   "Mid",
+   "Filter 1",
+   "Filter 2"
+  ]
+ },
+ {
+  "key": "compress",
+  "label": "Compress",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "outWidth",
+  "label": "Out width",
+  "unit": "%",
+  "minimum": 0.0,
+  "maximum": 200.0,
+  "default": 100.0
+ },
+ {
+  "key": "outGain",
+  "label": "Out gain",
+  "unit": "dB",
+  "minimum": -18.0,
+  "maximum": 18.0,
+  "default": 0.0
+ },
+ {
+  "key": "softClip",
+  "label": "Soft clip",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ }
+]

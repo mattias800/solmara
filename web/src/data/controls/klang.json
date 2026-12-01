@@ -1,0 +1,1216 @@
+[
+ {
+  "key": "volume",
+  "label": "Volume",
+  "unit": "dB",
+  "minimum": -48.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "shape",
+  "label": "Body",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 9.0,
+  "default": 0.0,
+  "choices": [
+   "Marimba bar",
+   "Vibraphone bar",
+   "Xylophone bar",
+   "Free bar",
+   "Tube",
+   "Glass bowl",
+   "Tine",
+   "Plate",
+   "Bell",
+   "String"
+  ]
+ },
+ {
+  "key": "stretch",
+  "label": "Inharmonicity",
+  "unit": "",
+  "minimum": -1.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "decay",
+  "label": "Decay",
+  "unit": "s",
+  "minimum": 0.05,
+  "maximum": 60.0,
+  "default": 1.6
+ },
+ {
+  "key": "damping",
+  "label": "Damping",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 1.2
+ },
+ {
+  "key": "position",
+  "label": "Strike position",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.2
+ },
+ {
+  "key": "hardness",
+  "label": "Mallet hardness",
+  "unit": "dial",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 4.5
+ },
+ {
+  "key": "velocityHardness",
+  "label": "Velocity to hardness",
+  "unit": "dial",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 5.0
+ },
+ {
+  "key": "dynamics",
+  "label": "Dynamics",
+  "unit": "dial",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 6.0
+ },
+ {
+  "key": "damper",
+  "label": "Damper",
+  "unit": "dial",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 0.0
+ },
+ {
+  "key": "sustain",
+  "label": "Sustain",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "width",
+  "label": "Width",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.5
+ },
+ {
+  "key": "motor",
+  "label": "Motor",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "motorRate",
+  "label": "Motor rate",
+  "unit": "Hz",
+  "minimum": 0.5,
+  "maximum": 12.0,
+  "default": 5.0
+ },
+ {
+  "key": "motorDepth",
+  "label": "Motor depth",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.6
+ },
+ {
+  "key": "tune",
+  "label": "Tuning",
+  "unit": "cents",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "tube",
+  "label": "Resonator tube",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "tubeTune",
+  "label": "Tube tuning",
+  "unit": "cents",
+  "minimum": -100.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "noise",
+  "label": "Contact noise",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "noiseColor",
+  "label": "Noise color",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.5
+ },
+ {
+  "key": "bounce",
+  "label": "Bounce",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 0.8,
+  "default": 0.0
+ },
+ {
+  "key": "bounceTime",
+  "label": "Bounce time",
+  "unit": "ms",
+  "minimum": 1.0,
+  "maximum": 40.0,
+  "default": 8.0
+ },
+ {
+  "key": "roll",
+  "label": "Roll",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Held",
+   "Mod wheel"
+  ]
+ },
+ {
+  "key": "rollRate",
+  "label": "Roll rate",
+  "unit": "Hz",
+  "minimum": 2.0,
+  "maximum": 40.0,
+  "default": 12.0
+ },
+ {
+  "key": "rollSpread",
+  "label": "Roll spread",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.3
+ },
+ {
+  "key": "rollHands",
+  "label": "Roll hands",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.2
+ },
+ {
+  "key": "exciter",
+  "label": "Exciter",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Mallet",
+   "Pluck",
+   "Bow"
+  ]
+ },
+ {
+  "key": "resonator",
+  "label": "Resonator",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Modes",
+   "String"
+  ]
+ },
+ {
+  "key": "pluckLevel",
+  "label": "Pluck level",
+  "unit": "dB",
+  "minimum": -24.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "pluckPosition",
+  "label": "Pluck position",
+  "unit": "",
+  "minimum": 0.02,
+  "maximum": 0.5,
+  "default": 0.15
+ },
+ {
+  "key": "pluckSharpness",
+  "label": "Pluck sharpness",
+  "unit": "dial",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 5.0
+ },
+ {
+  "key": "pluckStyle",
+  "label": "Pluck style",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Pizzicato",
+   "Col legno"
+  ]
+ },
+ {
+  "key": "bartok",
+  "label": "Bartok snap",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "bartokVelocity",
+  "label": "Snap velocity",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.85
+ },
+ {
+  "key": "fingerBuzz",
+  "label": "Finger buzz",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "collisions",
+  "label": "Fingerboard",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "stringDecay",
+  "label": "String decay",
+  "unit": "s",
+  "minimum": 0.05,
+  "maximum": 60.0,
+  "default": 5.0
+ },
+ {
+  "key": "highDamp",
+  "label": "High damping",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.4
+ },
+ {
+  "key": "highDampKey",
+  "label": "High damping key",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.5
+ },
+ {
+  "key": "highDampSlope",
+  "label": "High damping slope",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.5
+ },
+ {
+  "key": "harmonicPosition",
+  "label": "Harmonic position",
+  "unit": "",
+  "minimum": 0.05,
+  "maximum": 0.5,
+  "default": 0.5
+ },
+ {
+  "key": "harmonicTouch",
+  "label": "Harmonic touch",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "body",
+  "label": "Instrument body",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 5.0,
+  "default": 0.0,
+  "choices": [
+   "None",
+   "Violin",
+   "Cello",
+   "Double bass",
+   "Guitar",
+   "Harp"
+  ]
+ },
+ {
+  "key": "bodySize",
+  "label": "Body size",
+  "unit": "",
+  "minimum": 0.5,
+  "maximum": 2.0,
+  "default": 1.0
+ },
+ {
+  "key": "bodySmear",
+  "label": "Body smear",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "bodyDirect",
+  "label": "Body direct",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.3
+ },
+ {
+  "key": "bodyWidth",
+  "label": "Body width",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.7
+ },
+ {
+  "key": "bowForce",
+  "label": "Bow force",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.6
+ },
+ {
+  "key": "bowSpeed",
+  "label": "Bow speed",
+  "unit": "x",
+  "minimum": 0.25,
+  "maximum": 4.0,
+  "default": 1.0
+ },
+ {
+  "key": "bowPosition",
+  "label": "Bow position",
+  "unit": "",
+  "minimum": 0.02,
+  "maximum": 0.4,
+  "default": 0.12
+ },
+ {
+  "key": "bowNoise",
+  "label": "Bow noise",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.2
+ },
+ {
+  "key": "bowAccent",
+  "label": "Bow accent",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.3
+ },
+ {
+  "key": "bowVariation",
+  "label": "Bow variation",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.2
+ },
+ {
+  "key": "bowArticulationForce",
+  "label": "Articulation to force",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.4
+ },
+ {
+  "key": "keyMode",
+  "label": "Key mode",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Poly",
+   "Mono",
+   "Auto mono"
+  ]
+ },
+ {
+  "key": "autoRange",
+  "label": "Auto range",
+  "unit": "semitones",
+  "minimum": 1.0,
+  "maximum": 24.0,
+  "default": 4.0
+ },
+ {
+  "key": "legatoRetrigger",
+  "label": "Legato retrigger",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "glide",
+  "label": "Glide",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On",
+   "Auto"
+  ]
+ },
+ {
+  "key": "glideTime",
+  "label": "Glide time",
+  "unit": "s",
+  "minimum": 0.005,
+  "maximum": 2.0,
+  "default": 0.15
+ },
+ {
+  "key": "keySwitches",
+  "label": "Key switches",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "keySwitchKey",
+  "label": "Key switch octave",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 116.0,
+  "default": 24.0
+ },
+ {
+  "key": "keyLow",
+  "label": "Lowest key",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 127.0,
+  "default": 0.0
+ },
+ {
+  "key": "keyHigh",
+  "label": "Highest key",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 127.0,
+  "default": 127.0
+ },
+ {
+  "key": "octave",
+  "label": "Octave",
+  "unit": "",
+  "minimum": -3.0,
+  "maximum": 3.0,
+  "default": 0.0
+ },
+ {
+  "key": "pedal",
+  "label": "Sustain pedal",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "Sustain",
+   "Bow",
+   "Pluck",
+   "Col legno",
+   "Tremolo",
+   "Harmonics",
+   "Retrigger",
+   "Legato retrigger",
+   "Mono",
+   "Poly",
+   "Glide",
+   "Vibrato",
+   "Release damp"
+  ]
+ },
+ {
+  "key": "mpeForce",
+  "label": "Pressure to bow force",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.5
+ },
+ {
+  "key": "mpePosition",
+  "label": "Slide to bow position",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.5
+ },
+ {
+  "key": "bodyDensity",
+  "label": "Body density",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "bodyHill",
+  "label": "Bridge hill",
+  "unit": "dB",
+  "minimum": -18.0,
+  "maximum": 18.0,
+  "default": 0.0
+ },
+ {
+  "key": "bodyTop",
+  "label": "Body air",
+  "unit": "dB",
+  "minimum": -18.0,
+  "maximum": 18.0,
+  "default": 0.0
+ },
+ {
+  "key": "bowNoiseColor",
+  "label": "Bow noise color",
+  "unit": "",
+  "minimum": -1.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "bowDrift",
+  "label": "Bow drift",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "bowNoiseKey",
+  "label": "Bow noise by key",
+  "unit": "dB",
+  "minimum": -12.0,
+  "maximum": 12.0,
+  "default": 0.0
+ },
+ {
+  "key": "bowNoiseColorKey",
+  "label": "Bow noise color by key",
+  "unit": "",
+  "minimum": -1.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "pluckVelocity",
+  "label": "Pluck velocity to sharpness",
+  "unit": "dial",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 0.0
+ },
+ {
+  "key": "bendRange",
+  "label": "Bend range",
+  "unit": "semitones",
+  "minimum": 0.0,
+  "maximum": 24.0,
+  "default": 2.0
+ },
+ {
+  "key": "velocityCurve",
+  "label": "Velocity curve",
+  "unit": "",
+  "minimum": -1.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "vibratoRate",
+  "label": "Vibrato rate",
+  "unit": "Hz",
+  "minimum": 0.5,
+  "maximum": 12.0,
+  "default": 5.5
+ },
+ {
+  "key": "vibratoAmount",
+  "label": "Vibrato",
+  "unit": "cents",
+  "minimum": 0.0,
+  "maximum": 100.0,
+  "default": 0.0
+ },
+ {
+  "key": "vibratoDelay",
+  "label": "Vibrato delay",
+  "unit": "s",
+  "minimum": 0.0,
+  "maximum": 4.0,
+  "default": 0.0
+ },
+ {
+  "key": "vibratoScale",
+  "label": "Vibrato by",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 4.0,
+  "default": 0.0,
+  "choices": [
+   "None",
+   "Mod wheel",
+   "Expression",
+   "Breath",
+   "Pressure"
+  ]
+ },
+ {
+  "key": "tremolo",
+  "label": "Tremolo",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "lfoRate",
+  "label": "LFO rate",
+  "unit": "Hz",
+  "minimum": 0.05,
+  "maximum": 30.0,
+  "default": 2.0
+ },
+ {
+  "key": "lfoShape",
+  "label": "LFO shape",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 6.0,
+  "default": 0.0,
+  "choices": [
+   "Sine",
+   "Triangle",
+   "Saw up",
+   "Saw down",
+   "Square",
+   "Sample & hold",
+   "Smooth random"
+  ]
+ },
+ {
+  "key": "envAttack",
+  "label": "Mod env attack",
+  "unit": "s",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 0.0
+ },
+ {
+  "key": "envDecay",
+  "label": "Mod env decay",
+  "unit": "s",
+  "minimum": 0.01,
+  "maximum": 30.0,
+  "default": 1.0
+ },
+ {
+  "key": "mod1Source",
+  "label": "Mod 1 source",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Velocity",
+   "Mod envelope",
+   "LFO",
+   "Vibrato",
+   "Random",
+   "Key",
+   "Mod wheel",
+   "Breath",
+   "Expression",
+   "Pressure",
+   "Pitch bend",
+   "Articulation"
+  ]
+ },
+ {
+  "key": "mod1Amount",
+  "label": "Mod 1 amount",
+  "unit": "",
+  "minimum": -1.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "mod1Destination",
+  "label": "Mod 1 destination",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 21.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Pitch",
+   "Volume",
+   "Vibrato amount",
+   "Vibrato rate",
+   "LFO rate",
+   "Mod env decay",
+   "Strike position",
+   "Hardness",
+   "Decay",
+   "Damping",
+   "Inharmonicity",
+   "Contact noise",
+   "Tube",
+   "Roll rate",
+   "Width",
+   "Pluck position",
+   "String damping",
+   "Body size",
+   "Bow force",
+   "Bow speed",
+   "Bow position"
+  ]
+ },
+ {
+  "key": "mod1Scale",
+  "label": "Mod 1 scale",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "None",
+   "Velocity",
+   "Mod envelope",
+   "LFO",
+   "Vibrato",
+   "Random",
+   "Key",
+   "Mod wheel",
+   "Breath",
+   "Expression",
+   "Pressure",
+   "Pitch bend",
+   "Articulation"
+  ]
+ },
+ {
+  "key": "mod2Source",
+  "label": "Mod 2 source",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Velocity",
+   "Mod envelope",
+   "LFO",
+   "Vibrato",
+   "Random",
+   "Key",
+   "Mod wheel",
+   "Breath",
+   "Expression",
+   "Pressure",
+   "Pitch bend",
+   "Articulation"
+  ]
+ },
+ {
+  "key": "mod2Amount",
+  "label": "Mod 2 amount",
+  "unit": "",
+  "minimum": -1.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "mod2Destination",
+  "label": "Mod 2 destination",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 21.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Pitch",
+   "Volume",
+   "Vibrato amount",
+   "Vibrato rate",
+   "LFO rate",
+   "Mod env decay",
+   "Strike position",
+   "Hardness",
+   "Decay",
+   "Damping",
+   "Inharmonicity",
+   "Contact noise",
+   "Tube",
+   "Roll rate",
+   "Width",
+   "Pluck position",
+   "String damping",
+   "Body size",
+   "Bow force",
+   "Bow speed",
+   "Bow position"
+  ]
+ },
+ {
+  "key": "mod2Scale",
+  "label": "Mod 2 scale",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "None",
+   "Velocity",
+   "Mod envelope",
+   "LFO",
+   "Vibrato",
+   "Random",
+   "Key",
+   "Mod wheel",
+   "Breath",
+   "Expression",
+   "Pressure",
+   "Pitch bend",
+   "Articulation"
+  ]
+ },
+ {
+  "key": "mod3Source",
+  "label": "Mod 3 source",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Velocity",
+   "Mod envelope",
+   "LFO",
+   "Vibrato",
+   "Random",
+   "Key",
+   "Mod wheel",
+   "Breath",
+   "Expression",
+   "Pressure",
+   "Pitch bend",
+   "Articulation"
+  ]
+ },
+ {
+  "key": "mod3Amount",
+  "label": "Mod 3 amount",
+  "unit": "",
+  "minimum": -1.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "mod3Destination",
+  "label": "Mod 3 destination",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 21.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Pitch",
+   "Volume",
+   "Vibrato amount",
+   "Vibrato rate",
+   "LFO rate",
+   "Mod env decay",
+   "Strike position",
+   "Hardness",
+   "Decay",
+   "Damping",
+   "Inharmonicity",
+   "Contact noise",
+   "Tube",
+   "Roll rate",
+   "Width",
+   "Pluck position",
+   "String damping",
+   "Body size",
+   "Bow force",
+   "Bow speed",
+   "Bow position"
+  ]
+ },
+ {
+  "key": "mod3Scale",
+  "label": "Mod 3 scale",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "None",
+   "Velocity",
+   "Mod envelope",
+   "LFO",
+   "Vibrato",
+   "Random",
+   "Key",
+   "Mod wheel",
+   "Breath",
+   "Expression",
+   "Pressure",
+   "Pitch bend",
+   "Articulation"
+  ]
+ },
+ {
+  "key": "mod4Source",
+  "label": "Mod 4 source",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Velocity",
+   "Mod envelope",
+   "LFO",
+   "Vibrato",
+   "Random",
+   "Key",
+   "Mod wheel",
+   "Breath",
+   "Expression",
+   "Pressure",
+   "Pitch bend",
+   "Articulation"
+  ]
+ },
+ {
+  "key": "mod4Amount",
+  "label": "Mod 4 amount",
+  "unit": "",
+  "minimum": -1.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "mod4Destination",
+  "label": "Mod 4 destination",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 21.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "Pitch",
+   "Volume",
+   "Vibrato amount",
+   "Vibrato rate",
+   "LFO rate",
+   "Mod env decay",
+   "Strike position",
+   "Hardness",
+   "Decay",
+   "Damping",
+   "Inharmonicity",
+   "Contact noise",
+   "Tube",
+   "Roll rate",
+   "Width",
+   "Pluck position",
+   "String damping",
+   "Body size",
+   "Bow force",
+   "Bow speed",
+   "Bow position"
+  ]
+ },
+ {
+  "key": "mod4Scale",
+  "label": "Mod 4 scale",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 12.0,
+  "default": 0.0,
+  "choices": [
+   "None",
+   "Velocity",
+   "Mod envelope",
+   "LFO",
+   "Vibrato",
+   "Random",
+   "Key",
+   "Mod wheel",
+   "Breath",
+   "Expression",
+   "Pressure",
+   "Pitch bend",
+   "Articulation"
+  ]
+ },
+ {
+  "key": "articulationVelocity",
+  "label": "Articulation velocity",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0
+ },
+ {
+  "key": "articulationStartMin",
+  "label": "Start level min",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "articulationStartMax",
+  "label": "Start level max",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 1.0
+ },
+ {
+  "key": "articulationAttack",
+  "label": "Articulation attack",
+  "unit": "s",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 0.01
+ },
+ {
+  "key": "articulationDecay",
+  "label": "Articulation decay",
+  "unit": "s",
+  "minimum": 0.01,
+  "maximum": 10.0,
+  "default": 0.3
+ },
+ {
+  "key": "articulationSustainBy",
+  "label": "Sustain by",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 4.0,
+  "default": 2.0,
+  "choices": [
+   "Knob",
+   "Mod wheel",
+   "Expression",
+   "Breath",
+   "Pressure"
+  ]
+ },
+ {
+  "key": "articulationSustain",
+  "label": "Sustain level",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.7
+ },
+ {
+  "key": "articulationSustainMin",
+  "label": "Sustain min",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "articulationSustainMax",
+  "label": "Sustain max",
+  "unit": "",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.8
+ },
+ {
+  "key": "articulationRelease",
+  "label": "Articulation release",
+  "unit": "s",
+  "minimum": 0.0,
+  "maximum": 10.0,
+  "default": 0.0
+ }
+]
