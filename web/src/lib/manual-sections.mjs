@@ -35,14 +35,3 @@ export function manualFolder(device) {
 	if (device.group === 'Synths') return folderOf(`${device.part ?? 'other'} synths`);
 	return folderOf(device.group ?? 'other');
 }
-
-/** Where its chapter stood before the sections, for the redirects: none where it has not moved. */
-export function formerFolders(device) {
-	if (device.kind === 'midi') return [];
-	if (device.kind === 'instrument') return ['instruments'];
-	if (device.group === 'Guitar & bass') {
-		const part = { 'Guitar amps': 'amps', 'Bass amps': 'bass-amps', Pedals: 'pedals', Cabs: 'cabs' }[device.part];
-		return part ? ['guitar', `guitar/${part}`] : ['guitar'];
-	}
-	return ['effects'];
-}
