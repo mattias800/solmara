@@ -1860,9 +1860,9 @@
   "face": "berserk-amp"
  },
  {
-  "id": "builtin.leviathan-rig",
-  "slug": "leviathan-rig",
-  "label": "Leviathan Rig",
+  "id": "builtin.monster-amp",
+  "slug": "monster-amp",
+  "label": "Monster Amp",
   "kind": "effect",
   "group": "Guitar & bass",
   "part": "Guitar amps",
@@ -1872,7 +1872,7 @@
   "window": true,
   "sidechain": false,
   "controls": 33,
-  "face": "leviathan-rig"
+  "face": "monster-amp"
  },
  {
   "id": "builtin.djent-amp",
@@ -1890,9 +1890,9 @@
   "face": "djent-amp"
  },
  {
-  "id": "builtin.untitled-amp",
-  "slug": "untitled-amp",
-  "label": "Untitled Amp",
+  "id": "builtin.blast-amp",
+  "slug": "blast-amp",
+  "label": "Blast Amp",
   "kind": "effect",
   "group": "Guitar & bass",
   "part": "Guitar amps",
@@ -1902,7 +1902,7 @@
   "window": true,
   "sidechain": false,
   "controls": 35,
-  "face": "untitled-amp"
+  "face": "blast-amp"
  },
  {
   "id": "builtin.a2-modeler-amp",
