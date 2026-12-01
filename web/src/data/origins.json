@@ -1,5 +1,5 @@
 {
- "_": "Where each device comes from. A device listed in emulations emulates gear, analog or digital, and modeledOn says what it is modeled on, plainly: never by its maker's or its model's name, and never as another company's software. A device in unsaid was made with only other software as its reference: the website says neither where it comes from nor that it is our own. Any other device is a design of Solmara's own.",
+ "_": "Where each device comes from. A device listed in emulations emulates gear, analog or digital, and modeledOn says what it is modeled on, plainly: never by its maker's or its model's name, and never as another company's software. A device in unsaid was made with only other software as its reference, or plays another project's format (Neural Amp Modeler's captures): the website says neither where it comes from nor that it is our own. Any other device is a design of Solmara's own.",
  "unsaid": [
   "builtin.monster-amp",
   "builtin.djent-amp",
@@ -8,7 +8,9 @@
   "builtin.berserk-amp",
   "builtin.lofi-box",
   "builtin.formant-shifter",
-  "builtin.valve-character-compressor"
+  "builtin.valve-character-compressor",
+  "builtin.speaker-cabinet",
+  "builtin.a2-modeler-amp"
  ],
  "emulations": {
   "builtin.lead-head-amplifier": {
