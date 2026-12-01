@@ -179,7 +179,7 @@
   },
   "builtin.plate-reverb": {
    "circuit": "analog",
-   "modeledOn": "the late-1950s German studio plate: a sheet of steel in a frame two metres long"
+   "modeledOn": "the late-1950s German studio plate: a sheet of steel in a frame two meters long"
   },
   "builtin.germanium-mastering-eq": {
    "circuit": "analog",

@@ -115,5 +115,147 @@
   "minimum": 0.0,
   "maximum": 20000.0,
   "default": 8.0
+ },
+ {
+  "key": "filter",
+  "label": "Filter",
+  "unit": "switch",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0,
+  "choices": [
+   "Off",
+   "On"
+  ]
+ },
+ {
+  "key": "filterModel",
+  "label": "Filter model",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 15.0,
+  "default": 0.0,
+  "choices": [
+   "Transistor ladder",
+   "Diode ladder",
+   "Sallen-Key",
+   "OTA cascade",
+   "State variable",
+   "Pure",
+   "Scream ladder",
+   "June OTA",
+   "Promise OTA",
+   "Shy OTA",
+   "Two-Filter pair",
+   "Comb",
+   "Phaser",
+   "Formant",
+   "Ring",
+   "Reverb"
+  ]
+ },
+ {
+  "key": "filterType",
+  "label": "Filter type",
+  "unit": "choice",
+  "minimum": 0.0,
+  "maximum": 13.0,
+  "default": 0.0,
+  "choices": [
+   "Low 24",
+   "Low 12",
+   "Band 24",
+   "Band 12",
+   "High 24",
+   "High 12",
+   "Notch 24",
+   "Notch 12",
+   "Peak 24",
+   "Peak 12",
+   "All-pass 24",
+   "All-pass 12",
+   "Morph 24",
+   "Morph 12"
+  ]
+ },
+ {
+  "key": "filterCutoff",
+  "label": "Cutoff",
+  "unit": "Hz",
+  "minimum": 20.0,
+  "maximum": 20000.0,
+  "default": 2000.0
+ },
+ {
+  "key": "filterResonance",
+  "label": "Resonance",
+  "unit": "linear",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.2
+ },
+ {
+  "key": "filterDrive",
+  "label": "Drive",
+  "unit": "dB",
+  "minimum": 0.0,
+  "maximum": 24.0,
+  "default": 0.0
+ },
+ {
+  "key": "filterKeyTrack",
+  "label": "Key track",
+  "unit": "linear",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "filterEnvAmount",
+  "label": "Env amount",
+  "unit": "octaves",
+  "minimum": -6.0,
+  "maximum": 6.0,
+  "default": 0.0
+ },
+ {
+  "key": "filterMorph",
+  "label": "Morph",
+  "unit": "linear",
+  "minimum": 0.0,
+  "maximum": 2.0,
+  "default": 0.0
+ },
+ {
+  "key": "filterAttackMs",
+  "label": "Filter attack",
+  "unit": "ms",
+  "minimum": 0.0,
+  "maximum": 20000.0,
+  "default": 0.0
+ },
+ {
+  "key": "filterDecayMs",
+  "label": "Filter decay",
+  "unit": "ms",
+  "minimum": 0.0,
+  "maximum": 20000.0,
+  "default": 300.0
+ },
+ {
+  "key": "filterSustain",
+  "label": "Filter sustain",
+  "unit": "linear",
+  "minimum": 0.0,
+  "maximum": 1.0,
+  "default": 0.0
+ },
+ {
+  "key": "filterReleaseMs",
+  "label": "Filter release",
+  "unit": "ms",
+  "minimum": 0.0,
+  "maximum": 20000.0,
+  "default": 200.0
  }
 ]

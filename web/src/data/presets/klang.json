@@ -1,0 +1,232 @@
+[
+ {
+  "name": "Bartok Double Bass",
+  "category": "Bass",
+  "description": "A double bass plucked low over its body's air and top modes; the loud notes pulled and let snap against the fingerboard."
+ },
+ {
+  "name": "Bouncing Glockenspiel",
+  "category": "Bell",
+  "description": "Steel bars under brass mallets held loosely: each strike bounces twice or three times, weaker and sooner, with a bright tick."
+ },
+ {
+  "name": "Church Bell",
+  "category": "Bell",
+  "description": "A tuned bell struck at its rim: hum, prime, minor-third tierce, quint and nominal, ringing on."
+ },
+ {
+  "name": "Glass",
+  "category": "Bell",
+  "description": "A glass bowl tapped at its rim: its ring modes, few and pure, a long, glassy ring."
+ },
+ {
+  "name": "Glockenspiel",
+  "category": "Bell",
+  "description": "Free steel bars, untuned, 1 : 2.76 : 5.40, under brass mallets: a clear, ringing top."
+ },
+ {
+  "name": "Singing Glass",
+  "category": "Bell",
+  "description": "The glass bowl with a slow vibrato that waits after each note and swells in, deeper with the mod wheel, each note's its own."
+ },
+ {
+  "name": "Struck Plate",
+  "category": "Bell",
+  "description": "A thin steel plate struck off its middle: dense, inharmonic modes spreading across the sides."
+ },
+ {
+  "name": "Tubular Bells",
+  "category": "Bell",
+  "description": "Chimes struck at the cap by a rawhide hammer: the strike note an octave under the fourth mode, ringing on, a light damper."
+ },
+ {
+  "name": "Bowed Cymbal",
+  "category": "Bowed",
+  "description": "A thin plate bowed hard at its edge: a shimmering, metallic howl over its crowded modes."
+ },
+ {
+  "name": "Bowed Glass",
+  "category": "Bowed",
+  "description": "A glass bowl bowed at its rim: a singing, slowly swelling tone over its ring modes."
+ },
+ {
+  "name": "Bowed Harmonics",
+  "category": "Bowed",
+  "description": "A violin's strings touched lightly at their middle and bowed: the fundamental gone, the octave pure and glassy."
+ },
+ {
+  "name": "Bowed Vibraphone",
+  "category": "Bowed",
+  "description": "Aluminum bars bowed at their end: each swells slowly into a pure, still tone and rings on under the damper's pedal."
+ },
+ {
+  "name": "Double Bass Arco",
+  "category": "Bowed",
+  "description": "A double bass bowed near the bridge over its corpus and its air, sounding an octave under the keys as its part is written; a heavy bow and a little vibrato."
+ },
+ {
+  "name": "Flautando Violin",
+  "category": "Bowed",
+  "description": "A violin bowed lightly and fast over the fingerboard: soft and hollow, nearly a flute's tone."
+ },
+ {
+  "name": "Legato Violin Section",
+  "category": "Bowed",
+  "description": "One violin played as a section's line: mono and fingered legato, a softer attack, a wider, smeared body and each note's bow a little its own."
+ },
+ {
+  "name": "Solo Cello",
+  "category": "Bowed",
+  "description": "A cello bowed over its body's air, its wolf's mode and its bridge: a broad, singing tone, legato within a third and a slow vibrato."
+ },
+ {
+  "name": "Solo Viola",
+  "category": "Bowed",
+  "description": "The violin's body a sixth larger and its strings darker: a viola's alto, bowed a little further from the bridge."
+ },
+ {
+  "name": "Solo Violin",
+  "category": "Bowed",
+  "description": "A violin bowed a ninth of the way from the bridge, over its body's A0, B1- and B1+ and its bridge hill: fingered legato within a third, a vibrato that waits, swelling with expression."
+ },
+ {
+  "name": "Sul Ponticello Strings",
+  "category": "Bowed",
+  "description": "Strings bowed right at the bridge, pressed: glassy and brittle, the upper partials over the note."
+ },
+ {
+  "name": "Tremolo Strings",
+  "category": "Bowed",
+  "description": "Strings re-bowed fast while the keys are held, each chord's notes on strings of their own, the articulation swelling the whole."
+ },
+ {
+  "name": "Violin Col Legno",
+  "category": "Bowed",
+  "description": "Col legno battuto on a violin: the bow turned over and its wood struck on the string, a dry knock with the note in it; C1 bows it arco again."
+ },
+ {
+  "name": "Concert Marimba",
+  "category": "Mallet",
+  "description": "Rosewood bars over their tuned tubes: the note louder and rounder, its sustain taken by the tube, and the yarn's soft thud as it lands."
+ },
+ {
+  "name": "Concert Xylophone",
+  "category": "Mallet",
+  "description": "Bars tuned a twelfth over tubes that take both their note and their twelfth, under hard plastic that ticks as it lands."
+ },
+ {
+  "name": "Init",
+  "category": "Mallet",
+  "description": "A new Klang: a marimba's bar under a medium mallet, struck a little off its middle, no damper."
+ },
+ {
+  "name": "Marimba",
+  "category": "Mallet",
+  "description": "Rosewood bars tuned 1 : 4 : 10 under medium yarn: the low bars ring some two seconds, the top ones die at once, the upper partials long before the first."
+ },
+ {
+  "name": "Marimba Roll",
+  "category": "Mallet",
+  "description": "The concert marimba rolled by two soft mallets while a key is held, the hands a little uneven."
+ },
+ {
+  "name": "Marimba Wheel Roll",
+  "category": "Mallet",
+  "description": "Struck once; the mod wheel rolls the keys held, as loud as it is pushed, for swelling rolls."
+ },
+ {
+  "name": "Soft Yarn Marimba",
+  "category": "Mallet",
+  "description": "The same bars under soft yarn struck near the middle: round, dark, all fundamental."
+ },
+ {
+  "name": "Vibraphone",
+  "category": "Mallet",
+  "description": "Aluminum bars tuned 1 : 4 that ring for tens of seconds, the damper bar down on every key let go, and the motor turning the resonators' discs."
+ },
+ {
+  "name": "Vibraphone Motor Off",
+  "category": "Mallet",
+  "description": "The vibraphone with its motor stopped: a pure, still tone that the damper stops on each key let go."
+ },
+ {
+  "name": "Vibraphone Tubes",
+  "category": "Mallet",
+  "description": "Aluminum bars over their tubes, the motor's discs closing them off the bars and opening them again: the vibraphone's swell, through its resonators; the damper bar on every key let go."
+ },
+ {
+  "name": "Wood Block",
+  "category": "Mallet",
+  "description": "A short bar of hard wood under a hard stick: a dry knock at the key's pitch."
+ },
+ {
+  "name": "Xylophone",
+  "category": "Mallet",
+  "description": "Bars tuned a twelfth, 1 : 3, under hard plastic: short, dry and bright."
+ },
+ {
+  "name": "Col Legno Strings",
+  "category": "Pluck",
+  "description": "The bows turned over and their wood struck on a section's strings: a dry, ticking knock with the string's note in it, the bodies smeared as a section's are."
+ },
+ {
+  "name": "Concert Harp",
+  "category": "Pluck",
+  "description": "Gut strings plucked at their middle by the fingertips over a concert harp's soundboard, ringing on, no damper."
+ },
+ {
+  "name": "Hammered Dulcimer",
+  "category": "Pluck",
+  "description": "Light hammers bouncing on steel strings near their end, ringing on over a box, barely damped: bright and shimmering."
+ },
+ {
+  "name": "Hammered String",
+  "category": "Pluck",
+  "description": "A string struck near its end by a light hammer: every harmonic, the damper on each key let go."
+ },
+ {
+  "name": "Kalimba",
+  "category": "Pluck",
+  "description": "Steel tines plucked at their tips: a soft fundamental and the clamped bar's far overtones, 1 : 6.27 : 17.5."
+ },
+ {
+  "name": "Music Box",
+  "category": "Pluck",
+  "description": "Small hard tines plucked by pins: bright and tinkling, high up."
+ },
+ {
+  "name": "Nylon Guitar",
+  "category": "Pluck",
+  "description": "Nylon strings plucked by the fingertips near the bridge over a guitar's body: its air and top modes, rounder the softer it is played, with a warm ring."
+ },
+ {
+  "name": "Pizzicato Cello",
+  "category": "Pluck",
+  "description": "A cello's strings plucked over the fingerboard, through its body's air, its strong wolf mode and its bridge: round and resonant."
+ },
+ {
+  "name": "Pizzicato Violin",
+  "category": "Pluck",
+  "description": "A violin's strings plucked by a finger over the fingerboard, through its body's A0, B1- and B1+ and its bridge hill: short and woody."
+ },
+ {
+  "name": "Plucked Kalimba",
+  "category": "Pluck",
+  "description": "Steel tines plucked by the thumb's nail, the pluck on the clamped bar's modes: the fundamental and its far overtones, 1 : 6.27 : 17.5."
+ },
+ {
+  "name": "Steel-String Guitar",
+  "category": "Pluck",
+  "description": "Steel strings under a plectrum over a guitar's body: a bright attack with the pick's scrape, a long, shimmering ring, the strings a little stiff."
+ },
+ {
+  "name": "String Harmonics",
+  "category": "Pluck",
+  "description": "A guitar's strings touched lightly at their middle and plucked: the fundamental gone, the octave ringing pure and glassy."
+ },
+ {
+  "name": "Tremolo Mandolin",
+  "category": "Pluck",
+  "description": "Steel strings picked fast while a key is held, as a mandolin's tremolo, over a small bright body."
+ }
+]

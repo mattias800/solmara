@@ -1,0 +1,158 @@
+---
+title: "Klang"
+description: "Mallets on bodies built from their physics: marimba, vibraphone, xylophone, chimes, glass, kalimba, plate and bell."
+---
+
+{/* Written by scripts/manual_devices.py from the app and src/data/manual; edit those, or remove this line to write it by hand. */}
+
+import Shot from '../../../../../components/Shot.astro';
+import chain from '../../../../../assets/devices/chain/klang.webp';
+import window from '../../../../../assets/devices/klang.webp';
+
+**A design of Solmara's own.**
+
+A physical modeling instrument of our own: a mallet strikes a body that rings in its partials, each at its own frequency and decay, the higher dying sooner. The body a marimba's tuned bar, a vibraphone's or a xylophone's, a free bar, a chime's tube, a glass bowl, a tine, a plate, a tuned bell or a string; its inharmonicity, decay and damping; where the mallet strikes, and how hard its head is, velocity shortening its contact as Hertz's law has it. A damper on every key let go, the sustain switch and pedal (CC 64), a vibraphone's motor, and the partials spread across the sides. A resonator tube under each bar, the head's click and bounce, rolls on a held key or by the mod wheel; a velocity curve, the bend range, a vibrato with its delay, a tremolo, an LFO and a modulation envelope for each voice, and a matrix of four rows. 24 voices.
+
+[Klang on the website](/solmara/instruments/klang/)
+
+## In the device chain
+
+Klang on a track, as it starts.
+
+<a href={chain.src} title="The picture at its full size"><Shot src={chain} alt="Klang in a track's device chain, as it starts." /></a>
+
+## Its window
+
+The window opens from the key in the device's header, or with **Ctrl+Shift+W** (**Cmd+Shift+W** on a Mac) while the device has the focus.
+
+<a href={window.src} title="The picture at its full size"><Shot src={window} alt="Klang's window, as it starts." /></a>
+
+
+## Appendix: the factory presets
+
+Klang comes with 46 factory presets. Click the device's name to browse them, each with a line on what it is, and try one while the song plays. See [presets](/solmara/manual/guides/devices/#presets).
+
+- **Bass:** Bartok Double Bass.
+- **Bell:** Bouncing Glockenspiel, Church Bell, Glass, Glockenspiel, Singing Glass, Struck Plate, Tubular Bells.
+- **Bowed:** Bowed Cymbal, Bowed Glass, Bowed Harmonics, Bowed Vibraphone, Double Bass Arco, Flautando Violin, Legato Violin Section, Solo Cello, Solo Viola, Solo Violin, Sul Ponticello Strings, Tremolo Strings, Violin Col Legno.
+- **Mallet:** Concert Marimba, Concert Xylophone, Init, Marimba, Marimba Roll, Marimba Wheel Roll, Soft Yarn Marimba, Vibraphone, Vibraphone Motor Off, Vibraphone Tubes, Wood Block, Xylophone.
+- **Pluck:** Col Legno Strings, Concert Harp, Hammered Dulcimer, Hammered String, Kalimba, Music Box, Nylon Guitar, Pizzicato Cello, Pizzicato Violin, Plucked Kalimba, Steel-String Guitar, String Harmonics, Tremolo Mandolin.
+
+## Appendix: every control
+
+Each of the device's controls by the name automation and the inspector give it, with the values it can take and the one it starts at.
+
+| Control | Range | Starts at |
+| --- | --- | --- |
+| Volume | -48 dB to 12 dB | 0 dB |
+| Body | 10 choices: Marimba bar, Vibraphone bar, Xylophone bar, Free bar, … | Marimba bar |
+| Inharmonicity | -1 to 1 | 0 |
+| Decay | 0.05 s to 60 s | 1.6 s |
+| Damping | 0 to 2 | 1.2 |
+| Strike position | 0 to 1 | 0.2 |
+| Mallet hardness | 0 to 10 | 4.5 |
+| Velocity to hardness | 0 to 10 | 5 |
+| Dynamics | 0 to 10 | 6 |
+| Damper | 0 to 10 | 0 |
+| Sustain | Off, On | Off |
+| Width | 0 to 1 | 0.5 |
+| Motor | Off, On | Off |
+| Motor rate | 0.5 Hz to 12 Hz | 5 Hz |
+| Motor depth | 0 to 1 | 0.6 |
+| Tuning | -100 cents to 100 cents | 0 cents |
+| Resonator tube | 0 to 1 | 0 |
+| Tube tuning | -100 cents to 100 cents | 0 cents |
+| Contact noise | 0 to 1 | 0 |
+| Noise color | 0 to 1 | 0.5 |
+| Bounce | 0 to 0.8 | 0 |
+| Bounce time | 1 ms to 40 ms | 8 ms |
+| Roll | Off, Held, Mod wheel | Off |
+| Roll rate | 2 Hz to 40 Hz | 12 Hz |
+| Roll spread | 0 to 1 | 0.3 |
+| Roll hands | 0 to 1 | 0.2 |
+| Exciter | Mallet, Pluck, Bow | Mallet |
+| Resonator | Modes, String | Modes |
+| Pluck level | -24 dB to 12 dB | 0 dB |
+| Pluck position | 0.02 to 0.5 | 0.15 |
+| Pluck sharpness | 0 to 10 | 5 |
+| Pluck style | Pizzicato, Col legno | Pizzicato |
+| Bartok snap | 0 to 1 | 0 |
+| Snap velocity | 0 to 1 | 0.85 |
+| Finger buzz | 0 to 1 | 0 |
+| Fingerboard | 0 to 1 | 0 |
+| String decay | 0.05 s to 60 s | 5 s |
+| High damping | 0 to 1 | 0.4 |
+| High damping key | 0 to 1 | 0.5 |
+| High damping slope | 0 to 1 | 0.5 |
+| Harmonic position | 0.05 to 0.5 | 0.5 |
+| Harmonic touch | 0 to 1 | 0 |
+| Instrument body | None, Violin, Cello, Double bass, Guitar, Harp | None |
+| Body size | 0.5 to 2 | 1 |
+| Body smear | 0 to 1 | 0 |
+| Body direct | 0 to 1 | 0.3 |
+| Body width | 0 to 1 | 0.7 |
+| Bow force | 0 to 1 | 0.6 |
+| Bow speed | 0.25 x to 4 x | 1 x |
+| Bow position | 0.02 to 0.4 | 0.12 |
+| Bow noise | 0 to 1 | 0.2 |
+| Bow accent | 0 to 1 | 0.3 |
+| Bow variation | 0 to 1 | 0.2 |
+| Articulation to force | 0 to 1 | 0.4 |
+| Key mode | Poly, Mono, Auto mono | Poly |
+| Auto range | 1 semitones to 24 semitones | 4 semitones |
+| Legato retrigger | Off, On | Off |
+| Glide | Off, On, Auto | Off |
+| Glide time | 0.005 s to 2 s | 0.15 s |
+| Key switches | Off, On | Off |
+| Key switch octave | 0 to 116 | 24 |
+| Lowest key | 0 to 127 | 0 |
+| Highest key | 0 to 127 | 127 |
+| Octave | -3 to 3 | 0 |
+| Sustain pedal | 13 choices: Sustain, Bow, Pluck, Col legno, … | Sustain |
+| Pressure to bow force | 0 to 1 | 0.5 |
+| Slide to bow position | 0 to 1 | 0.5 |
+| Body density | 0 to 1 | 0 |
+| Bridge hill | -18 dB to 18 dB | 0 dB |
+| Body air | -18 dB to 18 dB | 0 dB |
+| Bow noise color | -1 to 1 | 0 |
+| Bow drift | 0 to 1 | 0 |
+| Bow noise by key | -12 dB to 12 dB | 0 dB |
+| Bow noise color by key | -1 to 1 | 0 |
+| Pluck velocity to sharpness | 0 to 10 | 0 |
+| Bend range | 0 semitones to 24 semitones | 2 semitones |
+| Velocity curve | -1 to 1 | 0 |
+| Vibrato rate | 0.5 Hz to 12 Hz | 5.5 Hz |
+| Vibrato | 0 cents to 100 cents | 0 cents |
+| Vibrato delay | 0 s to 4 s | 0 s |
+| Vibrato by | None, Mod wheel, Expression, Breath, Pressure | None |
+| Tremolo | 0 to 1 | 0 |
+| LFO rate | 0.05 Hz to 30 Hz | 2 Hz |
+| LFO shape | Sine, Triangle, Saw up, Saw down, Square, Sample & hold, Smooth random | Sine |
+| Mod env attack | 0 s to 10 s | 0 s |
+| Mod env decay | 0.01 s to 30 s | 1 s |
+| Mod 1 source | 13 choices: Off, Velocity, Mod envelope, LFO, … | Off |
+| Mod 1 amount | -1 to 1 | 0 |
+| Mod 1 destination | 22 choices: Off, Pitch, Volume, Vibrato amount, … | Off |
+| Mod 1 scale | 13 choices: None, Velocity, Mod envelope, LFO, … | None |
+| Mod 2 source | 13 choices: Off, Velocity, Mod envelope, LFO, … | Off |
+| Mod 2 amount | -1 to 1 | 0 |
+| Mod 2 destination | 22 choices: Off, Pitch, Volume, Vibrato amount, … | Off |
+| Mod 2 scale | 13 choices: None, Velocity, Mod envelope, LFO, … | None |
+| Mod 3 source | 13 choices: Off, Velocity, Mod envelope, LFO, … | Off |
+| Mod 3 amount | -1 to 1 | 0 |
+| Mod 3 destination | 22 choices: Off, Pitch, Volume, Vibrato amount, … | Off |
+| Mod 3 scale | 13 choices: None, Velocity, Mod envelope, LFO, … | None |
+| Mod 4 source | 13 choices: Off, Velocity, Mod envelope, LFO, … | Off |
+| Mod 4 amount | -1 to 1 | 0 |
+| Mod 4 destination | 22 choices: Off, Pitch, Volume, Vibrato amount, … | Off |
+| Mod 4 scale | 13 choices: None, Velocity, Mod envelope, LFO, … | None |
+| Articulation velocity | 0 to 1 | 1 |
+| Start level min | 0 to 1 | 0 |
+| Start level max | 0 to 1 | 1 |
+| Articulation attack | 0 s to 10 s | 0.01 s |
+| Articulation decay | 0.01 s to 10 s | 0.3 s |
+| Sustain by | Knob, Mod wheel, Expression, Breath, Pressure | Expression |
+| Sustain level | 0 to 1 | 0.7 |
+| Sustain min | 0 to 1 | 0 |
+| Sustain max | 0 to 1 | 0.8 |
+| Articulation release | 0 s to 10 s | 0 s |

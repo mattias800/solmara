@@ -4,7 +4,7 @@
   "label": "Model",
   "unit": "choice",
   "minimum": 0.0,
-  "maximum": 7.0,
+  "maximum": 15.0,
   "default": 0.0,
   "choices": [
    "Transistor ladder",
@@ -12,9 +12,17 @@
    "Sallen-Key",
    "OTA cascade",
    "State variable",
+   "Pure",
+   "Scream ladder",
+   "June OTA",
+   "Promise OTA",
+   "Shy OTA",
+   "Two-Filter pair",
    "Comb",
    "Phaser",
-   "Formant"
+   "Formant",
+   "Ring",
+   "Reverb"
   ]
  },
  {
@@ -22,7 +30,7 @@
   "label": "Type",
   "unit": "choice",
   "minimum": 0.0,
-  "maximum": 5.0,
+  "maximum": 13.0,
   "default": 0.0,
   "choices": [
    "Low 24",
@@ -30,7 +38,15 @@
    "Band 24",
    "Band 12",
    "High 24",
-   "High 12"
+   "High 12",
+   "Notch 24",
+   "Notch 12",
+   "Peak 24",
+   "Peak 12",
+   "All-pass 24",
+   "All-pass 12",
+   "Morph 24",
+   "Morph 12"
   ]
  },
  {

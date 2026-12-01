@@ -6,6 +6,7 @@
 export const deviceSections = [
 	['Analog synths', 'analog-synths'],
 	['Digital synths', 'digital-synths'],
+	['Physical synths', 'physical-synths'],
 	['Drums', 'drums'],
 	['Keys', 'keys'],
 	['Samplers', 'samplers'],
