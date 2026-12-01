@@ -2608,5 +2608,20 @@
   "sidechain": false,
   "controls": 9,
   "face": "drum-rack"
+ },
+ {
+  "id": "builtin.smedja-amp",
+  "slug": "smedja-amp",
+  "label": "Smedja Amp",
+  "kind": "effect",
+  "group": "Guitar & bass",
+  "part": "Guitar amps",
+  "tag": "amp designer",
+  "summary": "valve amp built from the parts you choose: stages, tone stack, power valves, rectifier and load",
+  "description": "A valve amp of our own, built from the parts the player chooses: one to five triode stages, each with its gain, a bright capacitor, its cathode bypassed fully, partly or not at all, and its coupling capacitor; a tone stack (the three-knob TMB, a top boost, a cascade's TMB with a five-band graphic, a Baxandall, or none) after the first stage or the last; a master or none; a power stage of two EL34, 6L6, EL84, 6V6 or KT88, push-pull or single-ended, with its loop's feedback, presence and depth; a silicon or valve rectifier and how far the supply sags; and the speaker's load, a 4x12, 2x12, 1x12 or resistive. Every knob glides and a change of parts crossfades. It holds the audio back by 38 frames.",
+  "window": true,
+  "sidechain": false,
+  "controls": 43,
+  "face": "smedja-amp"
  }
 ]

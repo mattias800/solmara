@@ -1,0 +1,85 @@
+---
+title: "Smedja Amp"
+description: "Valve amp built from the parts you choose: stages, tone stack, power valves, rectifier and load."
+---
+
+{/* Written by scripts/manual_devices.py from the app and src/data/manual; edit those, or remove this line to write it by hand. */}
+
+import Shot from '../../../../../components/Shot.astro';
+import chain from '../../../../../assets/devices/chain/smedja-amp.webp';
+import window from '../../../../../assets/devices/smedja-amp.webp';
+
+**A design of Solmara's own.**
+
+A valve amp of our own, built from the parts the player chooses: one to five triode stages, each with its gain, a bright capacitor, its cathode bypassed fully, partly or not at all, and its coupling capacitor; a tone stack (the three-knob TMB, a top boost, a cascade's TMB with a five-band graphic, a Baxandall, or none) after the first stage or the last; a master or none; a power stage of two EL34, 6L6, EL84, 6V6 or KT88, push-pull or single-ended, with its loop's feedback, presence and depth; a silicon or valve rectifier and how far the supply sags; and the speaker's load, a 4x12, 2x12, 1x12 or resistive. Every knob glides and a change of parts crossfades. It holds the audio back by 38 frames.
+
+[Smedja Amp on the website](/solmara/guitar/#smedja-amp)
+
+## In the device chain
+
+Smedja Amp on a track, as it starts.
+
+<a href={chain.src} title="The picture at its full size"><Shot src={chain} alt="Smedja Amp in a track's device chain, as it starts." /></a>
+
+## Its window
+
+The window opens from the key in the device's header, or with **Ctrl+Shift+W** (**Cmd+Shift+W** on a Mac) while the device has the focus.
+
+<a href={window.src} title="The picture at its full size"><Shot src={window} alt="Smedja Amp's window, as it starts." /></a>
+
+
+## Appendix: the factory presets
+
+Smedja Amp comes with 10 factory presets. Click the device's name to browse them, each with a line on what it is, and try one while the song plays. See [presets](/solmara/manual/guides/devices/#presets).
+
+Big Headroom, Cascade Lead, Chime Crunch, Doom Wall, Glass Clean, Plexi Grind, Single-Ended Spit, Small Box Breakup, Smooth Singer, Tight Modern.
+
+## Appendix: every control
+
+Each of the device's controls by the name automation and the inspector give it, with the values it can take and the one it starts at.
+
+| Control | Range | Starts at |
+| --- | --- | --- |
+| Input | -24 dB to 24 dB | 0 dB |
+| Stages | 1, 2, 3, 4, 5 | 3 |
+| Stage 1 gain | 0 to 10 | 6 |
+| Stage 1 bright | Off, Light, Strong | Off |
+| Stage 1 cathode | Full, Partial, None | Full |
+| Stage 1 coupling | Full, Tight, Thin | Full |
+| Stage 2 gain | 0 to 10 | 6 |
+| Stage 2 bright | Off, Light, Strong | Off |
+| Stage 2 cathode | Full, Partial, None | Full |
+| Stage 2 coupling | Full, Tight, Thin | Full |
+| Stage 3 gain | 0 to 10 | 6 |
+| Stage 3 bright | Off, Light, Strong | Off |
+| Stage 3 cathode | Full, Partial, None | Full |
+| Stage 3 coupling | Full, Tight, Thin | Full |
+| Stage 4 gain | 0 to 10 | 6 |
+| Stage 4 bright | Off, Light, Strong | Off |
+| Stage 4 cathode | Full, Partial, None | Full |
+| Stage 4 coupling | Full, Tight, Thin | Full |
+| Stage 5 gain | 0 to 10 | 6 |
+| Stage 5 bright | Off, Light, Strong | Off |
+| Stage 5 cathode | Full, Partial, None | Full |
+| Stage 5 coupling | Full, Tight, Thin | Full |
+| Tone stack | TMB, Top boost, Cascade, Baxandall, None | TMB |
+| Stack place | After stage 1, After the last | After the last |
+| Bass | 0 to 10 | 5 |
+| Mid | 0 to 10 | 5 |
+| Treble | 0 to 10 | 5 |
+| Graphic 80 Hz | -12 dB to 12 dB | 0 dB |
+| Graphic 240 Hz | -12 dB to 12 dB | 0 dB |
+| Graphic 750 Hz | -12 dB to 12 dB | 0 dB |
+| Graphic 2.2 kHz | -12 dB to 12 dB | 0 dB |
+| Graphic 6.6 kHz | -12 dB to 12 dB | 0 dB |
+| Master volume | None, On | On |
+| Master | 0 to 10 | 5 |
+| Power valves | EL34, 6L6, EL84, 6V6, KT88 | EL34 |
+| Power | Push-pull, Single-ended | Push-pull |
+| Feedback | 0% to 100% | 50% |
+| Presence | 0 to 10 | 5 |
+| Depth | 0 to 10 | 0 |
+| Rectifier | Silicon, Valve | Silicon |
+| Sag | 0% to 100% | 30% |
+| Speaker load | 4x12, 2x12, 1x12, Resistive | 4x12 |
+| Level | -24 dB to 24 dB | 0 dB |
