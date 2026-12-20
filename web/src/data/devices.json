@@ -1651,8 +1651,8 @@
  },
  {
   "id": "builtin.echo-workstation",
-  "slug": "echo-lad",
-  "label": "Echo Lad",
+  "slug": "four-machine-echo",
+  "label": "Four-Machine Echo",
   "kind": "effect",
   "group": "Delay and reverb",
   "part": "Delays",
@@ -1662,7 +1662,7 @@
   "window": false,
   "sidechain": false,
   "controls": 18,
-  "face": "echo-lad"
+  "face": "four-machine-echo"
  },
  {
   "id": "builtin.formant-shifter",
