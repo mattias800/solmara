@@ -55,6 +55,7 @@ Solmara searches that folder and every folder in it, and imports everything it k
 | SY55, SY77 | Their waves, as wave card files |
 | SY99 | Its waves |
 | W77 and W85 wave cards | Their waves and drums |
+| DD-55C | Its 128 instruments and two drum sets |
 | RY30 | Its drum voices, four drum sets made of them, and two with every voice and every wave |
 | RSC30 wave cards | Their waves and drums |
 | Montage libraries (`.X7L`, `.X7U`) | Their performances and drum sets, FM sounds included |
