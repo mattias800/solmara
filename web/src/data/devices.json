@@ -2623,5 +2623,20 @@
   "sidechain": false,
   "controls": 43,
   "face": "smedja-amp"
+ },
+ {
+  "id": "builtin.rompler",
+  "slug": "rompler",
+  "label": "Rompler",
+  "kind": "instrument",
+  "group": "Samplers",
+  "part": null,
+  "tag": "rompler",
+  "summary": "plays the patches and drum sets of the 1990s and 2000s sound boards and synths you own, from your own ROM dumps",
+  "description": "Plays the sound boards, cards and synths of the 1990s and 2000s you own, from your own dumps of their ROMs: their patches and drum sets, with their waves, envelopes, filters, LFOs and controller matrix. A generic instrument, not an emulation of one machine; its Character is how envelopes curve and filters step: Original, as the sound's own machine has them, or Clean, our own. Install a library by dropping its files on the editor, or with library rompler-install; each of its sounds is then a preset. Nothing of a library is kept in a project, which names it, and plays silence where it is missing. 32 voices.",
+  "window": false,
+  "sidechain": false,
+  "controls": 9,
+  "face": "rompler"
  }
 ]
