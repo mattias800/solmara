@@ -32,7 +32,7 @@ Pages are Markdown, in four kinds after the [Diátaxis](https://diataxis.fr) fra
 | `concepts/` | Explanation | wants to understand how a part works |
 | `reference/` | Reference | wants to look something up |
 
-The sidebar is set in `astro.config.mjs`. Write for musicians: plain words, second person, one idea a paragraph. Name Solmara's own devices only, never the hardware or the makers they are modeled on.
+The sidebar is set in `astro.config.mjs`. Write for musicians: plain words, second person, one idea a paragraph. Name Solmara's own devices only, never the hardware or the makers they are modeled on. The one exception is what a device imports: the instruments and formats the Rompler reads, and the presets other devices open, are named plainly, as nobody could find their own otherwise.
 
 The manual's pictures come from Solmara too: `python screenshots/shoot.py PATH/TO/BUILD` builds the demo song in `screenshots/night-drive.json` and crops the pictures into `src/assets/clips/`.
 

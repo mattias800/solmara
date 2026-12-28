@@ -1,7 +1,7 @@
 {
-  "_": "Hand-kept choices the device export cannot make. inProgress: devices still being built, shown with a tag. hidden: devices that are parts of others or only for testing, left off the website (the manual still lists them). mastering: the mastering suite's devices, in its order.",
+  "_": "Hand-kept choices the device export cannot make. inProgress: devices still being built, shown with a tag. hidden: devices that are parts of others or only for testing, left off the website (the manual still lists them), and the Rompler, which is in the manual alone so far. mastering: the mastering suite's devices, in its order.",
   "inProgress": ["builtin.vireo"],
-  "hidden": ["builtin.basic-synth", "builtin.ph8-part", "builtin.ph6-part", "builtin.ph9-part", "builtin.instrument-rack"],
+  "hidden": ["builtin.basic-synth", "builtin.ph8-part", "builtin.ph6-part", "builtin.ph9-part", "builtin.instrument-rack", "builtin.rompler"],
   "mastering": [
     "builtin.listening-eq",
     "builtin.parametric-eq",
