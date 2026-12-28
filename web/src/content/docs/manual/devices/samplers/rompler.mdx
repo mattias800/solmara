@@ -27,11 +27,11 @@ Until you import something, Rompler has nothing to play and its display asks for
 1. Click Rompler's display to open its sound browser.
 2. Click **Import ROMs from a folder…** at the bottom, and choose the folder your files are in.
 
-Solmara searches that folder and every folder in it, and imports everything it knows. It recognizes files by what is in them, so it does not matter what they are called. You can also drop files or a folder anywhere on Solmara.
+Solmara searches that folder and every folder in it, and imports everything it knows. It recognizes files by what is in them, so it does not matter what they are called; only SysEx and Triton files must keep their endings, `.syx` and `.PCG`. You can also drop files or a folder anywhere on Solmara.
 
 - **Keep a synth's files together.** A synth often has its sounds in one file and its waves in several others. All of them are needed, in the same import. If some are missing, Solmara tells you which files it found only a part of.
 - **You import once.** The files are copied into Solmara's own folder, so you can move or delete the originals afterwards.
-- **Some sounds need another library's waves.** A bank of patches for a synth plays that synth's waves, so import both. What is missing is named on the display.
+- **Some sounds need another library's waves.** A bank of patches for a synth plays that synth's waves, so import both. Until then the layers that play them say **Not here** on the display and are silent.
 
 ## What you can import
 
@@ -39,7 +39,7 @@ Solmara searches that folder and every folder in it, and imports everything it k
 
 | Instrument | What you get |
 | --- | --- |
-| JD-800 | Its patches, drum sets and waves |
+| JD-800 | Its patches, drum sets and waves; more patches as SysEx (`.syx`) |
 | JD-990 | Its patches, drum sets and waves; more banks as SysEx (`.syx`) |
 | JV-880 | Its patches and drum sets |
 | JV-1080, JV-2080 | Their patches and drum sets |
@@ -48,14 +48,14 @@ Solmara searches that folder and every folder in it, and imports everything it k
 | SR-JV80 expansion boards | The patches and drum sets of each board |
 | SRX expansion boards | The patches and drum sets of each board |
 | SO-PCM1 cards | The patches of each card |
-| SO-JD80 cards | Their waves, and the patches and drum sets that came with them as SysEx (`.syx`) |
+| SO-JD80 cards | Their waves, and the patches and drum sets that came with them as SysEx (`.syx`); many of these also play the JD-990's waves |
 | SN-U110 cards | The tones of each card |
 
 ### Korg
 
 | Instrument | What you get |
 | --- | --- |
-| M1 | Its waves and drums; its programs as SysEx (`.syx`) |
+| M1 | Its waves and drums; its programs as a SysEx dump of all its memory (`.syx`) |
 | M1 Plus-1 board | Its waves and programs |
 | Wavestation EX | The waves the EX added |
 | Triton EXB-PCM boards | Their waves; programs that play them as Triton sound files (`.PCG`) |
@@ -67,7 +67,7 @@ Solmara searches that folder and every folder in it, and imports everything it k
 | SY55, SY77 | Their waves, as wave card files |
 | SY99 | Its waves |
 | W77 and W85 wave cards | Their waves and drums |
-| RY30 | Its drum voices, and four drum sets made of them |
+| RY30 | Its drum voices, four drum sets made of them, and two with every voice and every wave |
 | RSC30 wave cards | Their waves and drums |
 | Montage libraries (`.X7L`, `.X7U`) | Their performances and drum sets, FM sounds included |
 | Motif XF libraries (`.X3A`) | Their voices and drum sets |
@@ -89,8 +89,9 @@ Solmara searches that folder and every folder in it, and imports everything it k
 
 - **The SY55's, SY77's and SY99's own voices.** Rompler plays the waves of these synths instead, a preset for each. Most of the SY77's and SY99's voices are made with FM.
 - **Combinations and multis** of the M1, the Triton and the K1: several programs stacked or split over the keys.
-- **The Triton's effects.** Its programs play dry.
-- **Sounds that play waves built into an instrument,** where all you have is a library for it. A sound with only a few such layers is imported and says that some of it is silent. One that would be mostly silent is left out.
+- **The Triton's drum programs and effects.** Its other programs play dry.
+- **The U-110's and U-220's patches.** Rompler plays the tones they are made of.
+- **Sounds that play waves built into an instrument,** where all you have is a library for it. A sound with some such layers is imported, and its description in the library says how many are silent. One that would be mostly silent is left out.
 - **Montage, Motif XF and MOXF libraries with packed recordings,** and libraries for the Montage M, MODX and Motif XS.
 - **Copy-protected or encrypted libraries.** Solmara does not get around copy protection.
 
